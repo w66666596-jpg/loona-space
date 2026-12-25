@@ -1,0 +1,32 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+
+# 日志与临时文件
+*.log
+*.tmp
+*.zip
+
+# 本地部署工具的缓存（如有）
+.netlify/
+.wrangler/
+node_modules/
+dist/
+
+
+
+
+
+
+
+
+
+
+
