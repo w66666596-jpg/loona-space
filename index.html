@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:,">
+<title>LOONA 宇宙 — 十二少女與一輪月亮</title>
+<meta name="description" content="LOONA 宇宙：本月少女十二人、LOONAVERSE 世界觀與莫比烏斯環——從出道企劃、解約之後到主打 MV 全圖鑑的時間線。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+JP:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<script src="assets/js/boot.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="nebula a" aria-hidden="true"></div>
+<div class="nebula b" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="hero">
+  <img class="bg" src="assets/images/hero.webp" srcset="assets/images/hero-1024.webp 1024w, assets/images/hero.webp 2048w" sizes="100vw" width="2048" height="1152" fetchpriority="high" decoding="async" alt="滿月被一條扭轉的紙環繞著，十二顆彩色星球沿紙環緩緩運行，月相碎片與星塵漂浮在星空">
+  <div class="hero-planets" id="heroPlanets" aria-hidden="true"></div>
+  <div class="moondust" id="moondust" aria-hidden="true"></div>
+  <div class="scroll-cue" aria-hidden="true">向下進入軌道</div>
+  <div class="lang-switch" data-no-i18n role="group" aria-label="Language / 語言">
+  <button type="button" data-lang="hans" class="on" aria-pressed="true" aria-label="简体中文">简体</button>
+  <button type="button" data-lang="hant" aria-pressed="false" aria-label="繁體中文">繁體</button>
+  <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+  <button type="button" data-lang="ja" aria-pressed="false" aria-label="日本語">日本語</button>
+  <button type="button" data-lang="ko" aria-pressed="false" aria-label="한국어">한국어</button>
+</div>
+  <div class="hero-inner">
+    <div class="kr" data-no-i18n><span>이달의 소녀</span><i aria-hidden="true">·</i><span>GIRL OF THE MONTH</span><i aria-hidden="true">·</i><span>本月少女</span><i aria-hidden="true">·</i><span>今月の少女</span></div>
+    <h1>LOO<span class="pi">Π</span>Δ 宇宙</h1>
+    <div class="sub">LOONA（本月少女）宇宙 · LOONAVERSE 時間線 — 十二少女與一輪月亮</div>
+    <p class="lede">2016 年 10 月，HeeJin 以 Solo 單曲〈ViViD〉先登場。此後一年多，成員一位接一位公開，每人都有自己的代表色、代表動物和一支 MV。故事裡她們分屬地球、中間地帶與伊甸園，彼此尋找；2018 年 8 月，十二個人終於以完整體站上同一個舞台。</p>
+  </div>
+</header>
+
+<nav class="toc" aria-label="頁面導航"><div class="toc-shell">
+  <div class="toc-scroll" id="tocScroll"><div class="toc-inner" id="tocInner">
+  <a href="#about">簡介</a><a href="#worlds">世界觀</a><a href="#predebut">出道前宣傳</a><a href="#timeline">時間線</a><a href="#members">小宇宙圖鑑</a><a href="#after">解約之後</a><a href="#mv-archive">主打 MV</a><a href="#collection">收藏牆</a><a href="#guide">如何閱讀</a>
+  <div class="lang-switch" data-no-i18n role="group" aria-label="Language / 語言">
+  <button type="button" data-lang="hans" class="on" aria-pressed="true" aria-label="简体中文">简体</button>
+  <button type="button" data-lang="hant" aria-pressed="false" aria-label="繁體中文">繁體</button>
+  <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+  <button type="button" data-lang="ja" aria-pressed="false" aria-label="日本語">日本語</button>
+  <button type="button" data-lang="ko" aria-pressed="false" aria-label="한국어">한국어</button>
+</div>
+  </div></div>
+  <div class="toc-fade left" aria-hidden="true"></div>
+  <div class="toc-fade right" aria-hidden="true"></div>
+  <div class="toc-track" id="tocTrack" role="scrollbar" tabindex="0" aria-controls="tocScroll" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="左右滑動導航"><div class="toc-thumb" id="tocThumb"></div></div>
+</div></nav>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>本月少女簡介<span class="en">About LOONA · 이달의 소녀</span></h2>
+  <p class="intro">LOONA 是韓國女子團體，韓文名 이달의 소녀，意思是「本月少女」；英文名 LOONA 由韓文名的子音重組而成，粉絲名 Orbit 指繞著月亮運行的軌道。她們出道的方式很少見：成員先逐一以 Solo 單曲亮相，累積了數十首歌之後，才以完整體正式出道。</p>
+  <div class="about-grid">
+    <div class="about-cards">
+      <article class="about-card reveal"><h3>這是什麼團體？</h3><p>成員有 HeeJin、HyunJin、HaSeul、YeoJin、ViVi、Kim Lip、JinSoul、Choerry、Yves、Chuu、Go Won 與 Olivia Hye（現名 HyeJu），每人都有代表色、代表動物和 Solo 單曲，也分屬 LOONA 1/3、ODD EYE CIRCLE、yyxy 三個小分隊。完整體在 2018 年 8 月以 [+ +] 和〈Hi High〉出道，之後發行〈Butterfly〉、〈So What〉、〈PTT〉，並在 Queendom 2 拿到亞軍。2022 至 2023 年全員與原公司解約，現在以 ARTMS、Loossemble 和各自 Solo 的身分活動，詳情在本頁後半。</p></article>
+      <article class="about-card reveal"><h3>企劃如何誕生：厚厚的世界觀企劃書</h3><p>製作人鄭炳基（Jaden Jeong）是韓國第一代 A&R，曾參與 Wonder Girls、2PM、INFINITE、Lovelyz 等團體的企劃。成員還沒選定之前，他已經寫好「本月少女」的完整企劃書：少女們住在不同的世界，沿著一條莫比烏斯環彼此尋找。企劃書放了好幾年，直到 2014 年業界「夢幻團隊」籌組新公司的計劃成形；2016 年 3 月，Polaris Entertainment 的子公司 BlockBerry Creative（BBC）成立，鄭炳基以自由身擔任創意總監，第一次全權主導一個團體，企劃才真正落地。</p></article>
+      <article class="about-card reveal"><h3>立項與規模</h3><p>2016 年 10 月 2 日，BBC 公布出道企劃，名義上為期十八個月：成員陸續以 Solo 單曲登場，小分隊穿插其間，MV 遠赴巴黎、東京、冰島、布達佩斯拍攝。完整體出道前，歌曲已累積近五十首、MV 三十支。對外宣稱的投入近一百億韓元，鄭炳基後來坦承那是行銷話術，實際約二十至三十億；以中小公司的規模來說，仍是一場豪賭。2018 年 8 月 19 日的出道演唱會 LOONAbirth，台下坐了約二千四百名粉絲。</p></article>
+      <article class="about-card reveal"><h3>為什麼特別？</h3><p>Solo、小分隊與完整體的歌詞、旋律和 MV 畫面互相引用，粉絲追更新的同時也在拼湊 LOONAVERSE 的線索。2019 年鄭炳基因創作理念分歧離開 BBC，世界觀隨之淡化；2021 年他創辦 MODHAUS，後來五位成員在那裡以 ARTMS 重新出發。下面從三個世界開始讀起。</p></article>
+    </div>
+    <figure class="about-fig reveal">
+      <figure class="ph cover" data-label="LOONA [+ +] album cover"><img src="assets/images/cover/plusplus.webp" srcset="assets/images/cover/plusplus-600.webp 600w, assets/images/cover/plusplus.webp 1200w" sizes="(max-width:640px) 80vw, 420px" alt="LOONA [+ +] album cover" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">完整體出道</span></figure>
+      <figcaption>[+ +] 封面。十二個人第一次出現在同一張專輯上。</figcaption>
+      <div class="about-facts">
+        <span><b>2014</b>企劃構想與新公司計劃</span>
+        <span><b>2016.03</b>BlockBerry Creative 成立</span>
+        <span><b>2016.10.02</b>十八個月企劃公布</span>
+        <span><b>2018.08</b>十二人完整體出道</span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section id="worlds">
+  <h2>世界觀 · 三個世界<span class="en">The Lore · Three Worlds</span></h2>
+  <p class="intro">官方專輯文案把 LOONAVERSE 分成地球、中間地帶與伊甸園，三個小分隊各住一處。<strong>她們分散在不同的世界，卻總在尋找彼此</strong>。</p>
+  <div class="worlds">
+    <article class="world reveal" style="--wc:var(--earth)">
+      <figure class="ph" data-label="LOONA 1/3 — Love &amp; Live 封面團體照"><img src="assets/images/unit/loona13-live.webp" srcset="assets/images/unit/loona13-live-960.webp 960w, assets/images/unit/loona13-live.webp 1920w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA 1/3 — Love &amp; Live 封面團體照" width="1920" height="985" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure>
+      <div class="glyph">1/3</div>
+      <h3>地球</h3><div class="unit">LOONA 1/3 · Love &amp; Live</div>
+      <p>巴黎、東京、冰島與香港的街景是她們的日常：上學、暗戀、等一個人。色彩從這裡開始蔓延，邪惡也悄悄滲進來，後來的改版專輯就叫 Love &amp; Evil。YeoJin 是那道「/」——她在森林裡迷路，沒能跟上其他人。</p>
+      <div class="who"><span class="chip">HeeJin</span><span class="chip">HyunJin</span><span class="chip">HaSeul</span><span class="chip">ViVi</span><span class="chip">YeoJin /</span></div>
+    </article>
+    <article class="world reveal" style="--wc:var(--middle)">
+      <figure class="ph" data-label="ODD EYE CIRCLE — Girl Front MV"><img src="assets/images/mv/tyInv6RWL0Q.webp" srcset="assets/images/mv/tyInv6RWL0Q-640.webp 640w, assets/images/mv/tyInv6RWL0Q.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="ODD EYE CIRCLE — Girl Front MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure>
+      <div class="glyph">◐</div>
+      <h3>中間地帶</h3><div class="unit">ODD EYE CIRCLE · Mix &amp; Match</div>
+      <p>地球與宇宙之間的地帶，官方文案直接稱它「Middle Earth」。三原色中的紅與藍住在這裡，眼睛是異色瞳（Odd Eye），能穿越維度；故事裡她們負責在世界之間奔走，把散落的少女找回來。</p>
+      <div class="who"><span class="chip">Kim Lip</span><span class="chip">JinSoul</span><span class="chip">Choerry</span></div>
+    </article>
+    <article class="world reveal" style="--wc:var(--eden)">
+      <figure class="ph" data-label="LOONA yyxy — love4eva MV"><img src="assets/images/mv/tIWpr3tHzII.webp" srcset="assets/images/mv/tIWpr3tHzII-640.webp 640w, assets/images/mv/tIWpr3tHzII.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA yyxy — love4eva MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure>
+      <div class="glyph">yyxy</div>
+      <h3>伊甸園</h3><div class="unit">LOONA yyxy · beauty&amp;thebeat</div>
+      <p>環的另一面，與地球互為鏡像的樂園。少女們本是天使，卻開始渴望樂園之外的東西。Yves 咬下蘋果，離開樂園墜向地球——在這個故事裡，墮落是她自己做的選擇。</p>
+      <div class="who"><span class="chip">Yves</span><span class="chip">Chuu</span><span class="chip">Go Won</span><span class="chip">Olivia Hye</span></div>
+    </article>
+  </div>
+
+  <div class="mobius reveal">
+    <h3>莫比烏斯環<span class="en">The Möbius Strip</span></h3>
+    <canvas class="mobius-canvas" id="mobiusPaper" role="img" aria-label="一條扭轉的紙帶環緩緩旋轉，兩顆星沿著它無限循環"></canvas>
+    <p>把紙帶扭轉 180° 再接起來，得到的環只有一面，沿著它走永遠走不完。LOONAVERSE 借用了這個形狀：走著走著就翻到另一面，樂園變成地球，愛變成惡，Mix 變成 Max。官方在 Yves 的專輯文案裡點名了莫比烏斯環，粉絲則用它來解釋 MV 裡反覆出現的倒置與重複——同樣的場景，總是隔一段時間又出現一次。</p>
+    <div class="pairs">
+      <span class="pair">Love &amp; Live<i>⇄</i>Love &amp; Evil</span>
+      <span class="pair">Mix &amp; Match<i>⇄</i>Max &amp; Match</span>
+      <span class="pair">beauty<i>&amp;</i>thebeat</span>
+      <span class="pair">[+ +]<i>→</i>[X X]</span>
+    </div>
+  </div>
+
+  <div class="christmas reveal">
+    <h3>聖誕夜：三個世界相觸的一夜<span class="en">The Carol · Christmas Night</span></h3>
+    <p class="x-intro">官方從未說聖誕節是世界觀的核心。只是企劃兩次在十二月走到關鍵節點，粉絲又把散落的線索拼成了同一夜。每年十二月重看這幾支 MV，雪景裡的相遇總會再發生一次。</p>
+    <figure class="x-fig">
+      <figure class="ph" data-label="HeeJin, HaSeul and HyunJin — The Carol MV"><img src="assets/images/unit/the-carol.webp" srcset="assets/images/unit/the-carol-640.webp 640w, assets/images/unit/the-carol.webp 1280w" sizes="(max-width:640px) 92vw, 1024px" alt="HeeJin, HaSeul and HyunJin — The Carol MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">The Carol · 2016</span></figure>
+      <figcaption>〈The Carol〉裡的 HeeJin、HaSeul 與 HyunJin：紅禮物盒、聖誕樹，與一場羽毛大戰的前一刻。</figcaption>
+    </figure>
+    <div class="x-grid">
+      <article class="x-card">
+        <h4>官方：兩次十二月</h4>
+        <p>2016 年 12 月 15 日 HaSeul 的單曲發行，B 面〈The Carol〉由 HeeJin、HyunJin 與 HaSeul 合唱，是 LOONA 第一首季節歌。官方文案稱它為「LOONA 自己的聖誕主題」；MV 在倫敦拍攝，地球的少女們穿著睡衣，在禮物盒與羽毛之間打鬧。</p>
+        <p>隔年十二月，ViVi、Choerry 與 Yves 跨小分隊組成 ViRryVes，發行〈The Carol 2.0〉。官方明說這是為假期而作、想與粉絲一起過節的歌；三個人剛好各來自一個世界。</p>
+      </article>
+      <article class="x-card theory">
+        <h4>粉絲理論：同一夜</h4>
+        <p>Orbit 相信〈The Carol〉的羽毛場景，和 Chuu〈Heart Attack〉裡夢見與 Yves 一起過聖誕的段落，發生在同一夜：Chuu 被 HaSeul 叫醒時，HaSeul 穿的正是〈The Carol〉裡的服裝。</p>
+        <p>紅盒藍絲帶的禮物在兩支 MV 裡一模一樣，盒中爆出的絨羽被解讀為 Yves 留下的痕跡；布景裡還藏著小鳥、貓頭鷹、狼與兔子等代表動物的小裝飾。地球的少女們在慶祝，Chuu 在夢裡赴約——粉絲把這一夜讀成三個世界第一次彼此觸碰。</p>
+      </article>
+    </div>
+    <p class="x-close">聖誕節在 LOONAVERSE 裡的分量，一半來自企劃節奏的巧合，一半來自粉絲願意把巧合當真。這也是這個世界一直被閱讀的方式。</p>
+  </div>
+</section>
+
+
+<section id="predebut">
+  <h2>出道前宣傳<span class="en">Before the Debut</span></h2>
+  <p class="intro">完整體出道之前，LOONA 的世界是靠<strong>逐月揭曉成員的企劃、官方網站和貼滿首爾的海報</strong>一點一點搭起來的。名義上每月揭曉一位成員，實際節奏並不嚴格：2017 年初先組了 LOONA 1/3，年中組 ODD EYE CIRCLE，ViVi 與 Yves 都隔了數月才登場，同一個月份也在不同年份重複出現。粉絲習慣在午夜守著官網更新，從海報與封面裡找線索。</p>
+  <div class="pre-grid">
+    <article class="site-card reveal">
+      <figure class="ph" data-label="HeeJin — ViViD MV"><img src="assets/images/mv/-FCYE87P5L0.webp" srcset="assets/images/mv/-FCYE87P5L0-640.webp 640w, assets/images/mv/-FCYE87P5L0.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="HeeJin — ViViD MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">loonatheworld.com</span></figure>
+      <div class="sc-body">
+        <div class="domain">loonatheworld.com</div>
+        <h3>正面的世界：官方主頁</h3>
+        <p>2016 年 9 月初，首爾主要巴士站先貼出寫著「이달의 소녀-희진」的海報，沒有人知道她是誰；9 月 26 日午夜，官方主頁、YouTube 與 SNS 同步公開 HeeJin 的預告片，謎底才揭曉。此後每位成員登場的節奏都差不多：<b>剪影海報先公布揭曉日期</b>，概念照在午夜與正午分批釋出（HaSeul 正午是假小子造型、午夜是長髮），接著是 MV 預告與單曲本身。官網如今已失效，只剩網址還印在舊海報的角落。</p>
+      </div>
+    </article>
+    <article class="site-card reveal">
+      <figure class="ph" data-label="Yves — new MV"><img src="assets/images/mv/LIDe-yTxda0.webp" srcset="assets/images/mv/LIDe-yTxda0-640.webp 640w, assets/images/mv/LIDe-yTxda0.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Yves — new MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">dlrowehtanool.com</span></figure>
+      <div class="sc-body">
+        <div class="domain rev">dlrowehtanool.com</div>
+        <h3>倒置的世界：環的另一面</h3>
+        <p>2017 年 11 月 14 日，Yves 的概念照上，官網網址被<b>整個倒過來寫</b>。點進去只有一頁：標題寫著「Mobius」，一條黃色莫比烏斯環緩緩旋轉，環心是 LOONA 的標誌。這是官方第一次親自證實莫比烏斯環存在。2018 年 3 月 23 日 Olivia Hye 揭曉期間，網站更新了唯一一次：標題變成「Eden」，畫面換成旋轉的 DNA 雙螺旋，還缺了一對核苷酸。2019 年 7 月影片失效，2020 年初網站關閉；本頁主視覺的旋轉紙環，就是向它致敬。</p>
+      </div>
+    </article>
+  </div>
+  <div class="play-grid">
+    <article class="play-card reveal"><figure class="ph" data-label="HyunJin — Around You MV"><img src="assets/images/mv/mybsDDymrsc.webp" srcset="assets/images/mv/mybsDDymrsc-640.webp 640w, assets/images/mv/mybsDDymrsc.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="HyunJin — Around You MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="pc-body"><h3>Who's Next Girl?</h3><p>第一張出現在 2016 年 10 月 23 日：撐傘的少女遮住臉，畫面只寫「Who's Next Girl? 2016.10.28」。五天後揭曉的是 HyunJin。後來每位成員揭曉前都有這樣一張剪影海報，粉絲要先猜上一個月。</p></div></article>
+    <article class="play-card reveal"><figure class="ph" data-label="JinSoul — Singing in the Rain MV"><img src="assets/images/mv/RWeyOyY_puQ.webp" srcset="assets/images/mv/RWeyOyY_puQ-640.webp 640w" sizes="(max-width:640px) 92vw, 400px" alt="JinSoul — Singing in the Rain MV" width="640" height="360" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="pc-body"><h3>一秒少女與雙色預告</h3><p>JinSoul 先在 ViVi 的 B 面 MV 裡露臉一秒，粉絲因此叫她「一秒少女」。輪到她揭曉時，預告破例做了藍、黑兩版，對應她的雙代表色。</p></div></article>
+    <article class="play-card reveal"><figure class="ph" data-label="LOONA — Hi High MV"><img src="assets/images/mv/846cjX0ZTrk.webp" srcset="assets/images/mv/846cjX0ZTrk-640.webp 640w, assets/images/mv/846cjX0ZTrk.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA — Hi High MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="pc-body"><h3>出席卡集章</h3><p>每張個人單曲都附一張出席卡，顏色隨成員而異，HeeJin 的是白色。帶著卡去簽名會集章，集滿十二位成員，就能在出道演唱會 LOONAbirth 參加 Meet &amp; Greet。</p></div></article>
+    <article class="play-card reveal"><figure class="ph" data-label="LOONA — favOriTe MV"><img src="assets/images/mv/AFJPFfnzZ7w.webp" srcset="assets/images/mv/AFJPFfnzZ7w-640.webp 640w, assets/images/mv/AFJPFfnzZ7w.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA — favOriTe MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="pc-body"><h3>684 天的倒數</h3><p>2018 年 8 月出道前夕的預告圖上寫著一串數字：1、44、72、104……542，那是每位成員的 Solo MV 距 HeeJin 第一天的天數。文案寫道：向著 LOONA 的第 684 天，Hi High。</p></div></article>
+  </div>
+
+  <div class="poster-note reveal">
+    <h3>海報與封面的版式</h3>
+    <p>個人單曲的封面版式慢慢在變。前四張上半部是白底，印著「이달의 소녀」、帶下劃線的編號和手寫字體的成員名，下半部才是滿版照片；從 ViVi 起改成整張特寫，團名與手寫名縮到角落。編號按發行順序往上加，小分隊專輯也算在內，所以 Yves 的封面寫的是「No.13」。首批與預購海報用的就是各版本的封面圖：<b>個人版只有新成員一個人，合唱版則讓她和先公開的成員同框</b>。看著封面一張張排下去，人就這樣慢慢到齊了。</p>
+    <p>下方每張卡把兩個版本並排：左邊是個人版（Kim Lip、Yves 為 A 版，HeeJin 為數位封面），右邊是與先公開成員同框的合唱版，或 B 版、實體封面。YeoJin 有三版，全部列出。</p>
+  </div>
+  <div class="poster-grid"><article class="poster-card reveal" style="--mc:#ff5fa2"><div class="duo"><figure><div class="ph cover" data-label="HeeJin single digital cover"><img src="assets/images/cover/heejin.webp" srcset="assets/images/cover/heejin-600.webp 600w, assets/images/cover/heejin.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="HeeJin single digital cover" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>數位封面</figcaption></figure><figure><div class="ph cover" data-label="HeeJin single physical cover"><img src="assets/images/cover/heejin-b.webp" srcset="assets/images/cover/heejin-b-400.webp 400w, assets/images/cover/heejin-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="HeeJin single physical cover" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>實體版封面</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.1</span><span class="po-name">HeeJin</span><span class="po-month">2016.10</span></div><p>企劃的第一張單曲，封面只有一版，照片在巴黎的花園拍攝。首批預購附海報一張。</p></div></article><article class="poster-card reveal" style="--mc:#ffd23e"><div class="duo"><figure><div class="ph cover" data-label="HyunJin single cover, HyunJin version"><img src="assets/images/cover/hyunjin.webp" srcset="assets/images/cover/hyunjin-600.webp 600w, assets/images/cover/hyunjin.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="HyunJin single cover, HyunJin version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>HyunJin</figcaption></figure><figure><div class="ph cover" data-label="HyunJin single cover, HeeJin and HyunJin version"><img src="assets/images/cover/hyunjin-b.webp" srcset="assets/images/cover/hyunjin-b-400.webp 400w, assets/images/cover/hyunjin-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="HyunJin single cover, HeeJin and HyunJin version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>HeeJin &amp; HyunJin</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.2</span><span class="po-name">HyunJin</span><span class="po-month">2016.11</span></div><p>東京街邊，她穿白高領靠著黃黑相間的路牌回頭；與 HeeJin 合拍的那張則回到法國。海報隨版本附贈。</p></div></article><article class="poster-card reveal" style="--mc:#3ecf6e"><div class="duo"><figure><div class="ph cover" data-label="HaSeul single cover, HaSeul version"><img src="assets/images/cover/haseul.webp" srcset="assets/images/cover/haseul-600.webp 600w, assets/images/cover/haseul.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="HaSeul single cover, HaSeul version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>HaSeul</figcaption></figure><figure><div class="ph cover" data-label="HaSeul single cover, LOONA and HaSeul version"><img src="assets/images/cover/haseul-b.webp" srcset="assets/images/cover/haseul-b-400.webp 400w, assets/images/cover/haseul-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="HaSeul single cover, LOONA and HaSeul version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>LOONA &amp; HaSeul</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.3</span><span class="po-name">HaSeul</span><span class="po-month">2016.12</span></div><p>冰島與英國取景。假小子與長髮少女兩種造型，分別用在個人版與合唱版封面上。</p></div></article><article class="poster-card reveal" style="--mc:#ff8c3b"><div class="duo trio"><figure><div class="ph cover" data-label="YeoJin single cover, YeoJin version"><img src="assets/images/cover/yeojin.webp" srcset="assets/images/cover/yeojin-600.webp 600w, assets/images/cover/yeojin.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="YeoJin single cover, YeoJin version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>YeoJin</figcaption></figure><figure><div class="ph cover" data-label="YeoJin single cover, HaSeul and YeoJin version"><img src="assets/images/cover/yeojin-b.webp" srcset="assets/images/cover/yeojin-b-400.webp 400w, assets/images/cover/yeojin-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="YeoJin single cover, HaSeul and YeoJin version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>HaSeul &amp; YeoJin</figcaption></figure><figure><div class="ph cover" data-label="YeoJin single cover, LOONA and YeoJin version"><img src="assets/images/cover/yeojin-c.webp" srcset="assets/images/cover/yeojin-c-400.webp 400w, assets/images/cover/yeojin-c.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="YeoJin single cover, LOONA and YeoJin version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>LOONA &amp; YeoJin</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.4</span><span class="po-name">YeoJin</span><span class="po-month">2017.01</span></div><p>少見地做了三版，封面上的人一個比一個多：先是 YeoJin 一人，再加 HaSeul，最後 HeeJin 與 HyunJin 也一起入鏡。</p></div></article><article class="poster-card reveal" style="--mc:#ffb7c9"><div class="duo"><figure><div class="ph cover" data-label="ViVi single cover, ViVi version"><img src="assets/images/cover/vivi.webp" srcset="assets/images/cover/vivi-600.webp 600w, assets/images/cover/vivi.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="ViVi single cover, ViVi version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>ViVi</figcaption></figure><figure><div class="ph cover" data-label="ViVi single cover, HaSeul and ViVi version"><img src="assets/images/cover/vivi-b.webp" srcset="assets/images/cover/vivi-b-400.webp 400w, assets/images/cover/vivi-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="ViVi single cover, HaSeul and ViVi version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>HaSeul &amp; ViVi</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.5</span><span class="po-name">ViVi</span><span class="po-month">2017.04</span></div><p>粉髮配紅白條紋衫，趴在船上托著腮看鏡頭；與 HaSeul 同框時，兩人背靠背坐在甲板上，身後是海與大橋。個人封面從這張起改為滿版特寫。</p></div></article><article class="poster-card reveal" style="--mc:#e8344a"><div class="duo"><figure><div class="ph cover" data-label="Kim Lip single cover, version A"><img src="assets/images/cover/kimlip.webp" srcset="assets/images/cover/kimlip-600.webp 600w, assets/images/cover/kimlip.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Kim Lip single cover, version A" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>A 版</figcaption></figure><figure><div class="ph cover" data-label="Kim Lip single cover, version B"><img src="assets/images/cover/kimlip-b.webp" srcset="assets/images/cover/kimlip-b-400.webp 400w, assets/images/cover/kimlip-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Kim Lip single cover, version B" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>B 版</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.6</span><span class="po-name">Kim Lip</span><span class="po-month">2017.05</span></div><p>一張站在彩虹色光暈前，T 恤上印著紅唇；另一張退到深色背景裡，濕髮垂在白色背心上。CD 分白與黑，這張沒有合唱版封面。</p></div></article><article class="poster-card reveal" style="--mc:#3b82f6"><div class="duo"><figure><div class="ph cover" data-label="JinSoul single cover, JinSoul version"><img src="assets/images/cover/jinsoul.webp" srcset="assets/images/cover/jinsoul-600.webp 600w, assets/images/cover/jinsoul.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="JinSoul single cover, JinSoul version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>JinSoul</figcaption></figure><figure><div class="ph cover" data-label="JinSoul single cover, Kim Lip and JinSoul version"><img src="assets/images/cover/jinsoul-b.webp" srcset="assets/images/cover/jinsoul-b-400.webp 400w, assets/images/cover/jinsoul-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="JinSoul single cover, Kim Lip and JinSoul version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>Kim Lip &amp; JinSoul</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.7</span><span class="po-name">JinSoul</span><span class="po-month">2017.06</span></div><p>金髮垂到腰際，穿藍色短上衣靠在爬滿藤蔓的牆邊，手裡拎著一頂藍帽子；與 Kim Lip 同框時，兩人穿同款藍綠花紋衫，頭靠在一起。藍色是她的主要代表色。</p></div></article><article class="poster-card reveal" style="--mc:#9b5de5"><div class="duo"><figure><div class="ph cover" data-label="Choerry single cover, Choerry version"><img src="assets/images/cover/choerry.webp" srcset="assets/images/cover/choerry-600.webp 600w, assets/images/cover/choerry.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Choerry single cover, Choerry version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>Choerry</figcaption></figure><figure><div class="ph cover" data-label="Choerry single cover, JinSoul and Choerry version"><img src="assets/images/cover/choerry-b.webp" srcset="assets/images/cover/choerry-b-400.webp 400w, assets/images/cover/choerry-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Choerry single cover, JinSoul and Choerry version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>JinSoul &amp; Choerry</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.8</span><span class="po-name">Choerry</span><span class="po-month">2017.07</span></div><p>紫色暈染洋裝配多層銀鍊，靠著白牆回望；與 JinSoul 同框時兩人都換上白西裝，中間懸著一隻幾何形玻璃吊飾。她公開後，ODD EYE CIRCLE 三人到齊。</p></div></article><article class="poster-card reveal" style="--mc:#d94f70"><div class="duo"><figure><div class="ph cover" data-label="Yves single cover, version A"><img src="assets/images/cover/yves-a.webp" srcset="assets/images/cover/yves-a-400.webp 400w, assets/images/cover/yves-a.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Yves single cover, version A" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>A 版</figcaption></figure><figure><div class="ph cover" data-label="Yves single cover, version B"><img src="assets/images/cover/yves.webp" srcset="assets/images/cover/yves-600.webp 600w, assets/images/cover/yves.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Yves single cover, version B" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>B 版</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.9</span><span class="po-name">Yves</span><span class="po-month">2017.11</span></div><p>一張躺在白枕頭上，黑髮散開對著鏡頭笑；另一張站在戶外逆光裡，穿白色羽毛洋裝。兩張都是她一人，yyxy 的登場從這張開始。</p></div></article><article class="poster-card reveal" style="--mc:#ffb59e"><div class="duo"><figure><div class="ph cover" data-label="Chuu single cover, Chuu version"><img src="assets/images/cover/chuu.webp" srcset="assets/images/cover/chuu-600.webp 600w, assets/images/cover/chuu.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Chuu single cover, Chuu version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>Chuu</figcaption></figure><figure><div class="ph cover" data-label="Chuu single cover, Yves and Chuu version"><img src="assets/images/cover/chuu-b.webp" srcset="assets/images/cover/chuu-b-400.webp 400w, assets/images/cover/chuu-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Chuu single cover, Yves and Chuu version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>Yves &amp; Chuu</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.10</span><span class="po-name">Chuu</span><span class="po-month">2017.12</span></div><p>紅貝雷帽下，她咬住叉子上的奶油草莓，臉頰紅得像曬過太陽；另一張坐在沙發上，Yves 伸手替她整理頭上的蝴蝶結。MV 裡追著 Yves 跑的人，封面上終於和她並肩。</p></div></article><article class="poster-card reveal" style="--mc:#57cc99"><div class="duo"><figure><div class="ph cover" data-label="Go Won single cover, Go Won version"><img src="assets/images/cover/gowon.webp" srcset="assets/images/cover/gowon-600.webp 600w, assets/images/cover/gowon.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Go Won single cover, Go Won version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>Go Won</figcaption></figure><figure><div class="ph cover" data-label="Go Won single cover, Chuu and Go Won version"><img src="assets/images/cover/gowon-b.webp" srcset="assets/images/cover/gowon-b-400.webp 400w, assets/images/cover/gowon-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Go Won single cover, Chuu and Go Won version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>Chuu &amp; Go Won</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.11</span><span class="po-name">Go Won</span><span class="po-month">2018.01</span></div><p>窗光打在臉上，黑長直配白領黑裙，安靜地直視鏡頭；與 Chuu 同框時她換了淺色長髮與菱格紋洋裝，坐在粉紅西裝的 Chuu 身旁。合唱曲〈See Saw〉裡，Kim Lip 也跨小分隊來客串了一段。</p></div></article><article class="poster-card reveal" style="--mc:#c0c6d4"><div class="duo"><figure><div class="ph cover" data-label="Olivia Hye single cover, Olivia Hye version"><img src="assets/images/cover/oliviahye.webp" srcset="assets/images/cover/oliviahye-600.webp 600w, assets/images/cover/oliviahye.webp 1200w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Olivia Hye single cover, Olivia Hye version" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>Olivia Hye</figcaption></figure><figure><div class="ph cover" data-label="Olivia Hye single cover, Go Won and Olivia Hye version"><img src="assets/images/cover/oliviahye-b.webp" srcset="assets/images/cover/oliviahye-b-400.webp 400w, assets/images/cover/oliviahye-b.webp 800w" sizes="(max-width:640px) 44vw, (max-width:860px) 34vw, 380px" alt="Olivia Hye single cover, Go Won and Olivia Hye version" width="800" height="800" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></div><figcaption>Go Won &amp; Olivia Hye</figcaption></figure></div><div class="po-body"><div class="po-head"><span class="po-no">No.12</span><span class="po-name">Olivia Hye</span><span class="po-month">2018.03</span></div><p>冷藍調的特寫裡，她靠著窗邊，黑髮垂在深色上衣上；與 Go Won 同框時兩人換上黃格紋西裝，站在黃牆前一起笑。合唱曲〈Rosy〉由 HeeJin 與她同唱——最先公開的人，來迎接最後公開的人。</p></div></article></div>
+
+  <h3 class="after-sub">完整體出道海報：[+ +] 四版<span class="en">Four Posters</span></h3>
+  <p class="intro">[+ +] 在 2018 年 8 月 20 日發行，分四個版本，每版附一張對應海報。A 版是校服造型，B 版是日常服；一般版隨機附個人小卡，限定版附小分隊小卡。下圖用的是 MV 代表影像，各版海報實際以對應版本的封面圖印製。</p>
+  <div class="debut4">
+    <article class="poster-card reveal" style="--mc:var(--gold)"><figure class="ph" data-label="LOONA — favOriTe MV"><img src="assets/images/mv/AFJPFfnzZ7w.webp" srcset="assets/images/mv/AFJPFfnzZ7w-640.webp 640w, assets/images/mv/AFJPFfnzZ7w.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA — favOriTe MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">Normal A · MV 代表影像</span></figure><div class="po-body"><div class="po-head"><span class="po-name">一般 A 版</span></div><p>校服造型，白色 CD，個人小卡隨機附一張，共 12 種。</p></div></article>
+    <article class="poster-card reveal" style="--mc:var(--violet)"><figure class="ph" data-label="LOONA — favOriTe MV"><img src="assets/images/mv/AFJPFfnzZ7w.webp" srcset="assets/images/mv/AFJPFfnzZ7w-640.webp 640w, assets/images/mv/AFJPFfnzZ7w.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA — favOriTe MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">Limited A · MV 代表影像</span></figure><div class="po-body"><div class="po-head"><span class="po-name">限定 A 版</span></div><p>同樣是校服造型，封面不同，CD 是黑色；小卡換成小分隊卡，共 2 種，寫真內容與一般 A 版相同。</p></div></article>
+    <article class="poster-card reveal" style="--mc:var(--pink)"><figure class="ph" data-label="LOONA — Hi High MV"><img src="assets/images/mv/846cjX0ZTrk.webp" srcset="assets/images/mv/846cjX0ZTrk-640.webp 640w, assets/images/mv/846cjX0ZTrk.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA — Hi High MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">Normal B · MV 代表影像</span></figure><div class="po-body"><div class="po-head"><span class="po-name">一般 B 版</span></div><p>日常服造型，個人小卡隨機附一張，共 12 種。</p></div></article>
+    <article class="poster-card reveal" style="--mc:var(--middle)"><figure class="ph" data-label="LOONA — Hi High MV"><img src="assets/images/mv/846cjX0ZTrk.webp" srcset="assets/images/mv/846cjX0ZTrk-640.webp 640w, assets/images/mv/846cjX0ZTrk.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA — Hi High MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">Limited B · MV 代表影像</span></figure><div class="po-body"><div class="po-head"><span class="po-name">限定 B 版</span></div><p>日常服、不同封面；小分隊小卡共 2 種，寫真內容與一般 B 版相同。</p></div></article>
+  </div>
+</section>
+
+<section id="timeline">
+  <h2>時間線<span class="en">Timeline</span></h2>
+  <p class="intro">這條時間線把發行順序和故事裡的相遇放在一起看：左邊是<strong>實際發行的先後</strong>，右邊是<strong>她們在 LOONAVERSE 裡相遇的經過</strong>。可以用下面的按鈕，只看某一個世界。</p>
+  <div class="filters" role="group" aria-label="依世界篩選時間線">
+    <button class="on" data-f="all">全部</button>
+    <button data-f="earth">地球 1/3</button>
+    <button data-f="middle">中間地帶 OEC</button>
+    <button data-f="eden">伊甸園 yyxy</button>
+    <button data-f="union">十二人合流</button>
+    <button data-f="reality">現實軌道</button>
+  </div>
+  <div class="tl" id="tl"></div>
+</section>
+
+<section id="members">
+  <h2>成員意象與小宇宙圖鑑<span class="en">The Twelve Moons</span></h2>
+  <p class="intro">每位成員在圖鑑裡都有一顆繞月運行的星球，顏色、動物和意象各不相同。點軌道上的星球，或點下方卡片，看她的位置。十二個人，<strong>沒有誰比較亮</strong>。</p>
+  <p class="intro name-note">中文名並列在括號中：每位成員與團體 LOONA、ARTMS、Loossemble 皆附中文名；小分隊 LOONA 1/3、ODD EYE CIRCLE、yyxy 保留英文原名。ARTMS 取自月亮女神 Artemis，Loossemble 由 LOONA 與 assemble 合成；LATENCY、TDYA 無通用中文譯名，保留英文。</p>
+  <div class="stage reveal" id="stage" aria-label="十二位成員星球繞月軌道圖">
+    <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+    <div class="stage-moon" aria-hidden="true"></div>
+    <div class="stage-cap" id="stageCap">星球繞著月亮運行，點一顆看她的資料</div>
+  </div>
+  <div class="orbit" id="orbit"></div>
+  <div class="detail" id="detail"></div>
+</section>
+
+
+<section id="after">
+  <h2>解約之後<span class="en">After the Moon Split</span></h2>
+  <p class="intro">2022 年冬天起，成員陸續與原公司解約。從頭到尾沒有人宣布 LOONA 解散；她們各自去了新的公司，活動之餘仍常相聚。這一章寫到 <strong>2026 年 12 月</strong>。</p>
+  <div class="routes" id="routes"></div>
+
+  <h3 class="after-sub">相聚時刻<span class="en">Together Again</span></h3>
+  <p class="intro">解約之後，她們分屬不同公司，行程也各忙各的，但相聚的紀錄一直沒有停：驚喜現身、替對方寫歌、宣傳期在電視台碰面，還有深夜的 Girls' Night。</p>
+  <div class="reunions">
+    <div class="reunion reveal"><figure class="ph" data-label="Chuu — Howl MV"><img src="assets/images/mv/ZBl48MK17cI.webp" srcset="assets/images/mv/ZBl48MK17cI-640.webp 640w, assets/images/mv/ZBl48MK17cI.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Chuu — Howl MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2023.07.10</div><p>HyunJin 與 ViVi 登上 Chuu 的 YouTube 節目，慶祝她搬新家。這是解約之後，成員第一次在鏡頭前重聚。</p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="ODD EYE CIRCLE — Air Force One MV"><img src="assets/images/mv/UDxID0_A9x4.webp" srcset="assets/images/mv/UDxID0_A9x4-640.webp 640w, assets/images/mv/UDxID0_A9x4.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="ODD EYE CIRCLE — Air Force One MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2023.07.12</div><p>ODD EYE CIRCLE 回歸 showcase 上，Kim Lip 說：「LOONA 不是解散的團，我們為完整體活動敞開著可能性。」</p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="Loossemble — Sensitive MV"><img src="assets/images/mv/MMK3L4W70g4.webp" srcset="assets/images/mv/MMK3L4W70g4-640.webp 640w, assets/images/mv/MMK3L4W70g4.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Loossemble — Sensitive MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2023.07.29</div><p>Loossemble 的首場粉絲活動上，Chuu 與 Yves 驚喜現身，台上台下加起來有七位成員在場。</p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="Loossemble — Girls' Night MV"><img src="assets/images/mv/_JgwyxF2vfE.webp" srcset="assets/images/mv/_JgwyxF2vfE-640.webp 640w, assets/images/mv/_JgwyxF2vfE.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Loossemble — Girls' Night MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2023.09.15</div><p>Yves 為 Loossemble 寫了 B-side〈Strawberry soda〉，親自唱 guide。成員們說，這是一份禮物。</p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="Chuu — Howl MV"><img src="assets/images/mv/ZBl48MK17cI.webp" srcset="assets/images/mv/ZBl48MK17cI-640.webp 640w, assets/images/mv/ZBl48MK17cI.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Chuu — Howl MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2023.10</div><p>Chuu 在 Solo showcase 上說：「我們無數次聊過十二個人再一起表演，想盡快讓它成真。」</p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="Chuu — Strawberry Rush MV"><img src="assets/images/mv/JRbXa1w-Pa8.webp" srcset="assets/images/mv/JRbXa1w-Pa8-640.webp 640w, assets/images/mv/JRbXa1w-Pa8.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Chuu — Strawberry Rush MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2024</div><p>宣傳期重疊時，她們常在電視台化妝室碰面、互相打氣。Yves 說，她們約定好在各自的位置上做到最好。</p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="Chuu — XO, My Cyberlove MV"><img src="assets/images/mv/J3WxAEN2Ow4.webp" srcset="assets/images/mv/J3WxAEN2Ow4-640.webp 640w, assets/images/mv/J3WxAEN2Ow4.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Chuu — XO, My Cyberlove MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2026.09</div><p>Chuu 與 HeeJin 的同框照片出現在彼此的 Instagram 上。</p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="YeoJin — Sugar Talk MV"><img src="assets/images/mv/SwqdmfItjbc.webp" srcset="assets/images/mv/SwqdmfItjbc-640.webp 640w, assets/images/mv/SwqdmfItjbc.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="YeoJin — Sugar Talk MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2026.12.17</div><p>YeoJin 與 Go Won 深夜一起拍的合照，發在彼此的社群上。</p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="Loossemble — Girls' Night MV"><img src="assets/images/mv/_JgwyxF2vfE.webp" srcset="assets/images/mv/_JgwyxF2vfE-640.webp 640w, assets/images/mv/_JgwyxF2vfE.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Loossemble — Girls' Night MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">2026.12.21</div><p>六人 Girls' Night：HeeJin、JinSoul、Choerry、Yves、Chuu、Go Won 在 Chuu 家相聚，笑聲被拍成了 Live Photo。<a href="https://www.instagram.com/reel/DhN0F5sN5Za/" target="_blank" rel="noopener">看這支 Reel ↗</a></p></div>
+    <div class="reunion reveal"><figure class="ph" data-label="LOONA — Butterfly MV"><img src="assets/images/mv/XEOCbFJjRw0.webp" srcset="assets/images/mv/XEOCbFJjRw0-640.webp 640w, assets/images/mv/XEOCbFJjRw0.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="LOONA — Butterfly MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure><div class="r-date">至今</div><p>十二人完整體尚未正式宣布重聚；不過從這些紀錄看，她們的聯繫一直都在。</p></div>
+  </div>
+
+  <article class="yeojin-card reveal"><figure class="ph" data-label="YeoJin — Kiss Later MV · No.4"><img src="assets/images/mv/thpTOAS1Vgg.webp" srcset="assets/images/mv/thpTOAS1Vgg-640.webp 640w" sizes="(max-width:640px) 92vw, 400px" alt="YeoJin — Kiss Later MV · No.4" width="640" height="360" loading="lazy" decoding="async" onerror="this.classList.add('broken')"><span class="ph-tag">No.4 → No.10</span></figure>
+    <h3>YeoJin 十周年 — <span class="script">Dear. My Boo</span></h3>
+    <p>2017 年 1 月 16 日，YeoJin 以〈Kiss Later〉登場，單曲封面上寫著「No.4」。十年後，<strong>2026 年 12 月 16 日</strong>，她公布了十周年粉絲見面會 <strong>「2027 YEOJIN 10th ANNIVERSARY FAN MEETING Dear My BOO」</strong>（2027.01.15 20:00，首爾 Salon Moonbow）。見面會海報沿用當年個人單曲的封面格式：下劃線的「No.10」、大大的「여진」、橙色手寫標題，下半部是滿版特寫。編號從 No.4 變成 No.10。</p>
+    <p>隨後還有歐洲 fan con 巡演《10VE》（2027 年 2 月，倫敦與阿姆斯特丹，場地以官方公告為準）。十周年快樂，YeoJin。</p>
+    <div class="y-links">
+      <a href="https://www.instagram.com/p/DhAA4zuSq3K/" target="_blank" rel="noopener">YeoJin 官方公告 ↗</a>
+      <a href="https://www.instagram.com/p/DhACWMKu4DP/" target="_blank" rel="noopener">MUMW 官方公告 ↗</a>
+    </div>
+  </article>
+</section>
+
+
+<section id="mv-archive">
+  <h2>主打歌 MV 全圖鑑<span class="en">Title Track MV Archive</span></h2>
+  <p class="intro">這裡收錄成員 Solo、小分隊與完整體的主打歌，也包括解約後 ARTMS、Loossemble 與各自 Solo／企劃作品的主打、雙主打與獨立單曲，附官方 YouTube 連結，更新至 2026 年 12 月。<strong>沒有官方 MV 的，會另外標明。</strong></p>
+  <div class="mv-tools">
+    <div class="filters" role="group" aria-label="依時期篩選主打歌 MV">
+      <button class="mvfilter on" data-mf="all">全部</button>
+      <button class="mvfilter" data-mf="solo">十二位 Solo 登場</button>
+      <button class="mvfilter" data-mf="unit">小分隊</button>
+      <button class="mvfilter" data-mf="full">完整體</button>
+      <button class="mvfilter" data-mf="after">解約之後</button>
+    </div>
+    <div class="mv-search">
+      <label for="mvSearch">搜尋藝人或歌名</label>
+      <input id="mvSearch" type="search" placeholder="例如：Butterfly、田姬振、YeoJin" autocomplete="off">
+    </div>
+  </div>
+  <div class="mv-subfilters" id="mvSubFilters" role="group" aria-label="解約之後細分">
+    <span class="mv-sub-label">解約之後細分</span>
+    <button class="mvsubfilter on" data-msf="all">全部</button>
+    <button class="mvsubfilter" data-msf="artms">ARTMS</button>
+    <button class="mvsubfilter" data-msf="loossemble">Loossemble</button>
+    <button class="mvsubfilter" data-msf="yves">Yves</button>
+    <button class="mvsubfilter" data-msf="chuu">Chuu</button>
+    <button class="mvsubfilter" data-msf="yeojin">YeoJin</button>
+    <button class="mvsubfilter" data-msf="hyunjin">HyunJin</button>
+  </div>
+  <p class="mv-count" id="mvCount" role="status"></p>
+  <div class="mv-grid" id="mvGrid"></div>
+  <div class="mv-empty" id="mvEmpty">這條軌道上暫時找不到符合的 MV，換個關鍵字試試。</div>
+  <p class="mv-note">收錄主打、雙主打、改版主打與獨立／企劃單曲；B-side 與一般先行曲 MV 不列入，完整體先行單曲〈favOriTe〉與 Yves 的〈Hysteric〉因屬獨立單曲而收錄。連結優先採用藝人或經紀公司的官方頻道，少數為發行商頻道；visualizer、mood／track video 與 live clip 均另外標明。ViVi、Go Won、HyeJu 解約後未查得 Solo 主打 MV。查證日期：2026.12.25。</p>
+</section>
+
+<section id="collection">
+  <h2>收藏牆<span class="en">The Collection Wall</span></h2>
+  <p class="intro">這面牆收的是 Orbit 之間常被提起的作品：代表性的 MV、名舞台和粉絲圈的共同記憶，每一張都附公開連結，可以隨時重看。</p>
+  <div class="filters" role="group" aria-label="依類型篩選收藏">
+    <button class="cfilter on" data-cf="all">全部</button>
+    <button class="cfilter" data-cf="mv">MV</button>
+    <button class="cfilter" data-cf="stage">舞台</button>
+    <button class="cfilter" data-cf="material">物料</button>
+  </div>
+  <div class="wall" id="wall"></div>
+
+  <form class="addbox reveal" id="addForm">
+    <h3>把新的收藏釘上牆 ✦</h3>
+    <p class="hint">新增的收藏只保留在本次瀏覽；釘好後可以複製清單，分享給其他 Orbit。</p>
+    <div class="addgrid">
+      <div><label for="fType">類型</label>
+        <select id="fType"><option value="mv">MV</option><option value="stage">舞台</option><option value="material">物料</option></select></div>
+      <div><label for="fTitle">標題</label><input id="fTitle" required maxlength="80" placeholder="例如：LOONA《So What》MV"></div>
+      <div><label for="fLink">連結（可留空）</label><input id="fLink" type="url" placeholder="https://…"></div>
+      <div class="wide"><label for="fNote">一句註腳</label><textarea id="fNote" maxlength="240" placeholder="為什麼收藏它？那天發生了什麼？"></textarea></div>
+    </div>
+    <div class="addrow">
+      <button class="btn" type="submit">釘上收藏牆</button>
+      <button class="btn ghost" type="button" id="copyList">複製收藏清單</button>
+      <span class="addmsg" id="addMsg" role="status"></span>
+    </div>
+  </form>
+</section>
+
+<section id="guide">
+  <h2>如何閱讀這個世界<span class="en">Canon &amp; Theory</span></h2>
+  <div class="guide">
+    <article class="g-card reveal"><figure class="ph" data-label="Yves — new MV"><img src="assets/images/mv/LIDe-yTxda0.webp" srcset="assets/images/mv/LIDe-yTxda0-640.webp 640w, assets/images/mv/LIDe-yTxda0.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Yves — new MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure>
+      <h3>官方寫明的</h3>
+      <ul>
+        <li><b>三個世界</b>與小分隊的歸屬，寫在 [+ +] 的官方專輯文案裡。</li>
+        <li><b>莫比烏斯環</b>，Yves 的專輯文案親自點名，Love/Evil 與 Mix/Max 的倒置都與它有關。</li>
+        <li><b>Yves 離開伊甸園</b>，寫在〈new〉MV 的官方說明裡。</li>
+        <li><b>Chuu 與賣火柴的小女孩</b>，Chuu 的專輯文案引用了安徒生原作；雪地裡伸手的身影，官方標籤是 HaSeul。</li>
+        <li><b>[+ +] 的合流</b>，官方文案寫 1/3 遇見 OEC，再與 yyxy 匯合。</li>
+      </ul>
+    </article>
+    <article class="g-card reveal"><figure class="ph" data-label="Kim Lip — Eclipse MV"><img src="assets/images/mv/_qJEoSa3Ie0.webp" srcset="assets/images/mv/_qJEoSa3Ie0-640.webp 640w, assets/images/mv/_qJEoSa3Ie0.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Kim Lip — Eclipse MV" width="1280" height="720" loading="lazy" decoding="async" onerror="this.classList.add('broken')"></figure>
+      <h3>Orbit 拼湊的</h3>
+      <p>製作團隊從未公布完整劇本。HeeJin 創造三原色、Choerry 是 HyunJin 的鏡像、Olivia Hye 是 HeeJin 的影子、異色瞳各自的能力，這些說法來自粉絲對上百支 MV 的整理：顏色、鏡子、月相、水果、重複出現的場景，都被逐一記錄下來。</p>
+      <p style="margin-top:10px">讀 LOONAVERSE 時，與其找一個標準答案，不如像 Orbit 一樣反覆重看：<b style="color:var(--ink)">每看一次，總會多發現一點線索。</b></p>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <div class="moon">「我們會在月亮上相遇。」— Orbit 的名字，來自繞月而行的軌道。</div>
+  <p>資料來源：
+    <a href="https://www.kpopcomebacks.com/posts/loonaverse-explained/" target="_blank" rel="noopener">The LOONAVERSE Explained（官方文案考據）</a> ·
+    <a href="https://loonatheworld.fandom.com/wiki/LOONAVERSE/Overview" target="_blank" rel="noopener">LOOΠΔ Wiki — LOONAVERSE Overview</a> ·
+    <a href="https://kprofiles.com/loona-members-profile/" target="_blank" rel="noopener">KProfiles — 成員與發行日期</a> ·
+    <a href="https://loonathewiki.miraheze.org/wiki/Discography" target="_blank" rel="noopener">LOONA the Wiki — Discography</a> ·
+    <a href="https://www.soompi.com/article/1594422wpp/all-12-loona-members-leave-blockberrycreative" target="_blank" rel="noopener">Soompi — 十二人離開 BlockBerry</a> ·
+    <a href="https://www.koreajoongangdaily.com/entertainment/loona-members-stand-on-stage-as-subunit-odd-eye-circle/11836292" target="_blank" rel="noopener">Korea JoongAng Daily — OEC 回歸</a> ·
+    <a href="https://www.nme.com/news/music/loona-hyunjin-yeojin-vivi-gowon-hyeju-debut-loossemble-3475425" target="_blank" rel="noopener">NME — Loossemble 出道</a> ·
+    <a href="https://www.nme.com/news/music/chuu-says-loona-want-to-reunite-as-soon-as-possible-3518421" target="_blank" rel="noopener">NME — Chuu 談重聚</a> ·
+    <a href="https://www.allkpop.com/article/2026/01/former-loona-member-go-won-signs-with-plfil-entertainment" target="_blank" rel="noopener">allkpop — Go Won 簽約 PLFIL</a>
+  </p>
+  <p style="margin-top:10px">2023–2026 現實軌道（查證於 2026.12.25）：
+    <a href="https://www.nme.com/news/music/artms-virtual-angel-music-video-debut-3761132" target="_blank" rel="noopener">NME — ARTMS《DALL》／〈Virtual Angel〉</a> ·
+    <a href="https://www.nme.com/news/music/artms-renew-contracts-modhaus-3849261" target="_blank" rel="noopener">NME — ARTMS 與 MODHAUS 續約</a> ·
+    <a href="https://kprofiles.com/artms-discography/" target="_blank" rel="noopener">KProfiles — ARTMS 作品</a> ·
+    <a href="https://www.soompi.com/article/1819569wpp" target="_blank" rel="noopener">Soompi — 2026 Hanteo Music Awards</a> ·
+    <a href="https://en.wikipedia.org/wiki/Chuu" target="_blank" rel="noopener">Chuu — 公司與作品</a> ·
+    <a href="https://www.gmanetwork.com/lifestyle/news/141386/yves-drops-highly-anticipated-cute-anxiety-ep/story" target="_blank" rel="noopener">GMA — Yves《Cute &amp; Anxiety》</a> ·
+    <a href="https://www.allkpop.com/article/2026/06/yeojin-to-release-her-2nd-digital-single-lv2-this-month" target="_blank" rel="noopener">allkpop — YeoJin《Lv2》</a> ·
+    <a href="https://www.instagram.com/p/DhAA4zuSq3K/" target="_blank" rel="noopener">YeoJin — Dear My BOO 公告</a> ·
+    <a href="https://www.instagram.com/reel/DhN0F5sN5Za/" target="_blank" rel="noopener">HeeJin — 六人 Girls' Night Reel</a>
+  </p>
+  <p style="margin-top:10px">作品與相聚：
+    <a href="https://en.wikipedia.org/wiki/Yves_(singer)" target="_blank" rel="noopener">Yves — 《Soft Error》《NAIL》</a> ·
+    <a href="https://kprofiles.com/chuu-discography/" target="_blank" rel="noopener">KProfiles — Chuu 作品</a> ·
+    <a href="https://en.wikipedia.org/wiki/Odd_Eye_Circle" target="_blank" rel="noopener">ODD EYE CIRCLE — 回歸與 Solo 企劃</a> ·
+    <a href="https://en.wikipedia.org/wiki/Choerry" target="_blank" rel="noopener">Choerry — 〈Pressure〉</a> ·
+    <a href="https://thekrazemag.com/latest-updates/2025/10/21/kim-lip-stuns-in-new-single-can-you-entertain" target="_blank" rel="noopener">The Kraze — Kim Lip〈Can You Entertain?〉</a> ·
+    <a href="https://en.wikipedia.org/wiki/Heejin" target="_blank" rel="noopener">HeeJin 作品</a> ·
+    <a href="https://en.wikipedia.org/wiki/Haseul" target="_blank" rel="noopener">HaSeul 作品</a> ·
+    <a href="https://en.wikipedia.org/wiki/Hyunjin_(Loona_singer)" target="_blank" rel="noopener">HyunJin 活動</a> ·
+    <a href="https://en.wikipedia.org/wiki/Loossemble" target="_blank" rel="noopener">Loossemble 作品</a> ·
+    <a href="https://en.wikipedia.org/wiki/Yeojin" target="_blank" rel="noopener">YeoJin 作品</a> ·
+    <a href="https://www.allkpop.com/video/2023/07/chuu-reunites-with-loona-members-hyunjin-and-vivi-in-her-new-series-chuus-crumbling-down-mansion" target="_blank" rel="noopener">allkpop — HyunJin、ViVi 與 Chuu 重聚</a> ·
+    <a href="https://www.koreajoongangdaily.com/entertainment/just-happy-to-be-together-former-loona-members-reunite-as-loossemble/11035186" target="_blank" rel="noopener">Korea JoongAng Daily — Loossemble 與 Yves〈Strawberry soda〉</a> ·
+    <a href="https://www.koreajoongangdaily.com/entertainment/chuu-shows-off-lively-bubbly-and-playful-vibe-with-new-ep-strawberry-rush/12278677" target="_blank" rel="noopener">Korea JoongAng Daily — Chuu 談宣傳期相遇</a> ·
+    <a href="https://kpopping.com/kpics/260902-chuu-instagram-update-with-heejin" target="_blank" rel="noopener">Chuu 與 HeeJin 同框（2026.09）</a> ·
+    <a href="https://www.instagram.com/p/DhC_WIjlg31/" target="_blank" rel="noopener">YeoJin 與 Go Won 合照（2026.12.17）</a>
+  </p>
+  <p style="margin-top:10px">出道前宣傳：
+    <a href="https://www.xportsnews.com/article/770830" target="_blank" rel="noopener">Xports News — HeeJin 官網預告（2016）</a> ·
+    <a href="https://loonatheworld.fandom.com/wiki/LOONAVERSE/Other_lore/dlrowehtanool" target="_blank" rel="noopener">LOOΠΔ Wiki — dlrowehtanool</a> ·
+    <a href="https://kpopmerchandiseguide.com/discography/loona-albums" target="_blank" rel="noopener">KPop Merchandise Guide — 單曲與 [+ +] 各版本／海報</a> ·
+    <a href="https://www.soompi.com/article/1212063wpp/loona-gears-up-something-new-photo-go-won" target="_blank" rel="noopener">Soompi — 出道預告</a>
+  </p>
+  <p>團體簡介：<a href="https://en.wikipedia.org/wiki/Loona" target="_blank" rel="noopener">Wikipedia — LOONA 企劃與出道</a> · <a href="https://loonathewiki.miraheze.org/wiki/Jaden_Jeong" target="_blank" rel="noopener">LOOΠΔ Wiki — 鄭炳基與企劃起源</a> · <a href="https://crossing.cw.com.tw/article/15056" target="_blank" rel="noopener">換日線 — 世界觀與出道前規模</a></p>
+  <p style="margin-top:10px">配圖為官方 MV 縮略圖、專輯封面與宣傳照，版權屬原權利人；非 MV 畫面者以「代表影像」標示。</p>
+  <p style="margin-top:10px">非官方粉絲整理 · 故事解讀含粉絲理論，見「如何閱讀」一節。</p>
+  <p class="colophon">此頁製作於 2026 年聖誕節。2016 年企劃啟動時，成員還在一位一位公開；十年後的這一夜，把她們的故事整理在這裡，環仍在轉。</p>
+</div></footer>
+
+<script src="assets/js/names.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/i18n.js"></script>
+</body>
+</html>
