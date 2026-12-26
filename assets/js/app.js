@@ -706,7 +706,10 @@ function fitCanvas(cv){
        上留標籤高度，下留標籤＋底部說明牌。軌道以安全矩形中心為圓心。 */
     var padX=Math.ceil(maxLabHalf)+14,padTop=50,padBottom=capH+56;
     var cx=w/2,cy=(padTop+(h-padBottom))/2;
-    var maxRx=Math.max(56,w/2-padX),maxRy=Math.max(56,(h-padTop-padBottom)/2);
+    /* 縱半徑封頂不超過橫半徑：窄畫面（手機）上軌道收成正圓，
+       不被畫布高度縱向拉長；寬畫面本來縱半徑就較小，不受影響 */
+    var maxRx=Math.max(56,w/2-padX);
+    var maxRy=Math.min(maxRx,Math.max(56,(h-padTop-padBottom)/2));
     rings.forEach(function(r,i){
       r.style.width=(maxRx*RATIO[i]*2)+"px";r.style.height=(maxRy*RATIO[i]*2)+"px";
       r.style.left=cx+"px";r.style.top=cy+"px";

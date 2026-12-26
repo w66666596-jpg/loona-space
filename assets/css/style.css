@@ -358,7 +358,7 @@ html[lang="en"] .pin .ptype,html[lang="en"] .mv-cat{letter-spacing:.1em}
 @media(max-width:560px){.hero{padding-top:76px}.hero .lang-switch{top:10px;right:10px}.lang-switch button{padding:7px 11px;font-size:13px;min-height:36px}}
 @media print{.lang-switch{display:none!important}}
 @media(max-width:380px){.plabel{font-size:10px;padding:1px 5px}}
-@media(max-width:560px){.orbit{grid-template-columns:repeat(2,1fr)}section{padding-top:54px}.hero{min-height:86svh}.tl{padding-left:28px}.chapter{margin-left:-28px;padding:18px}.ev::before{left:-25px}.wall{grid-template-columns:1fr}.addgrid{grid-template-columns:1fr}.stage{aspect-ratio:1/1.6;min-height:540px}.stage-moon{width:56px;height:56px}.scroll-cue{display:none}.planet{width:42px;height:42px;margin:-21px 0 0 -21px}.planet .porb{width:21px;height:21px;margin:10px auto}.plabel{font-size:10.5px;padding:1px 6px}.stage-cap{font-size:14px;padding:4px 14px}}
+@media(max-width:560px){.orbit{grid-template-columns:repeat(2,1fr)}section{padding-top:54px}.hero{min-height:86svh}.tl{padding-left:28px}.chapter{margin-left:-28px;padding:18px}.ev::before{left:-25px}.wall{grid-template-columns:1fr}.addgrid{grid-template-columns:1fr}.stage{aspect-ratio:1/1.18;min-height:0}.stage-moon{width:56px;height:56px}.scroll-cue{display:none}.planet{width:42px;height:42px;margin:-21px 0 0 -21px}.planet .porb{width:21px;height:21px;margin:10px auto}.plabel{font-size:10.5px;padding:1px 6px}.stage-cap{font-size:14px;padding:4px 14px}}
 
 /* ===== 全項目配圖：官方 MV 縮略圖 ===== */
 .ph{position:relative;overflow:hidden;background:linear-gradient(140deg,rgba(124,58,237,.5),rgba(219,39,119,.32) 55%,rgba(245,201,123,.3));flex:none}
