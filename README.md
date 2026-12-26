@@ -31,8 +31,15 @@
     │   ├── i18n.js     # 五语翻译字典
     │   └── app.js      # 交互逻辑
     └── images/         # 全部图片（WebP，含响应式尺寸）
+        ├── hero.webp   # 首屏主图（另有 hero-1024.webp）
+        ├── after/      # 解约之后
+        ├── concept/    # 概念照与海报
         ├── cover/      # Solo / 专辑封面
+        ├── member/     # 成员图
         ├── mv/         # MV 画面
+        ├── predebut/   # 出道前宣传
+        ├── reunion/    # 相聚时刻
+        ├── timeline/   # 时间线配图
         └── unit/       # 小分队图片
 ```
 
