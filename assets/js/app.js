@@ -10,25 +10,25 @@ var CHAPTERS=[
 ];
 
 var EVENTS=[
- {ch:0,d:"2016.10.05",w:"earth",t:'HeeJin 登場 <span class="song">ViViD</span>',p:"MV 在巴黎拍攝，畫面從黑白開始，隨著她的歌聲染上顏色，是整個 LOONAVERSE 的創世畫面。她的代表色是鮮粉紅，代表動物是兔子。",mv:[["ViViD", "https://www.youtube.com/watch?v=-FCYE87P5L0"]]},
- {d:"2016.11.17",w:"earth",t:'HyunJin 登場 <span class="song">Around You</span>',p:"三原色之黃，MV 在東京拍攝，她在街景裡暗戀著某個人。她原本住在中間地帶，為了 HeeJin 來到地球，打破了那邊的平衡。",mv:[["Around You", "https://www.youtube.com/watch?v=mybsDDymrsc"]]},
- {d:"2016.12.15",w:"earth",t:'HaSeul 登場 <span class="song">Let Me In</span>',p:"代表色綠色、動物白鳥，後來成為隊長。她在冰島的雪原與飛機殘骸間歌唱，窺見了世界的真相，因而迷失，後來又出現在 Chuu 的雪地裡。",mv:[["Let Me In", "https://www.youtube.com/watch?v=6a4BWpBJppI"]]},
- {d:"2017.01.16",w:"earth",t:'YeoJin 登場 <span class="song">Kiss Later</span>',p:"橙色、青蛙，團裡最小的妹妹。因為年紀太小沒有加入 1/3，成為那道「/」；故事裡她在森林中迷路，是第一個失蹤的人。",mv:[["Kiss Later", "https://www.youtube.com/watch?v=thpTOAS1Vgg"]]},
+ {ch:0,d:"2016.10.05",day:1,w:"earth",t:'HeeJin 登場 <span class="song">ViViD</span>',p:"MV 在巴黎拍攝，畫面從黑白開始，隨著她的歌聲染上顏色，是整個 LOONAVERSE 的創世畫面。她的代表色是鮮粉紅，代表動物是兔子。",mv:[["ViViD", "https://www.youtube.com/watch?v=-FCYE87P5L0"]]},
+ {d:"2016.11.17",day:44,w:"earth",t:'HyunJin 登場 <span class="song">Around You</span>',p:"三原色之黃，MV 在東京拍攝，她在街景裡暗戀著某個人。她原本住在中間地帶，為了 HeeJin 來到地球，打破了那邊的平衡。",mv:[["Around You", "https://www.youtube.com/watch?v=mybsDDymrsc"]]},
+ {d:"2016.12.15",day:72,w:"earth",t:'HaSeul 登場 <span class="song">Let Me In</span>',p:"代表色綠色、動物白鳥，後來成為隊長。她在冰島的雪原與飛機殘骸間歌唱，窺見了世界的真相，因而迷失，後來又出現在 Chuu 的雪地裡。",mv:[["Let Me In", "https://www.youtube.com/watch?v=6a4BWpBJppI"]]},
+ {d:"2017.01.16",day:104,w:"earth",t:'YeoJin 登場 <span class="song">Kiss Later</span>',p:"橙色、青蛙，團裡最小的妹妹。因為年紀太小沒有加入 1/3，成為那道「/」；故事裡她在森林中迷路，是第一個失蹤的人。",mv:[["Kiss Later", "https://www.youtube.com/watch?v=thpTOAS1Vgg"]]},
  {d:"2017.03.13",w:"earth",t:'LOONA 1/3 出道 <span class="song">Love &amp; Live</span>',p:"LOONA 的第一個小分隊。主打〈지금, 좋아해〉唱的是日常與初戀，MV 在巴黎、東京、冰島與香港取景。",mv:[["Love & Live", "https://www.youtube.com/watch?v=4K4b9Z9lSwc"]]},
- {d:"2017.04.17",w:"earth",t:'ViVi 登場 <span class="song">Everyday I Love You</span>',p:"淡玫瑰色、小鹿，來自香港。她被邪惡污染，變成了仿生人；Love &amp; Evil 裡的「Evil」，有一部分寫在她身上。",mv:[["Everyday I Love You", "https://www.youtube.com/watch?v=ZNcBZM5SvbY"]]},
+ {d:"2017.04.17",day:195,w:"earth",t:'ViVi 登場 <span class="song">Everyday I Love You</span>',p:"淡玫瑰色、小鹿，來自香港。她被邪惡污染，變成了仿生人；Love &amp; Evil 裡的「Evil」，有一部分寫在她身上。",mv:[["Everyday I Love You", "https://www.youtube.com/watch?v=ZNcBZM5SvbY"]]},
  {d:"2017.04.27",w:"earth",t:'LOONA 1/3 改版專輯 <span class="song">Love &amp; Evil · Sonatine</span>',p:"ViVi 加入後，1/3 發行改版專輯《Love &amp; Evil》，主打〈Sonatine〉。地球的故事開始出現陰影。",mv:[["Sonatine", "https://www.youtube.com/watch?v=a6JmCdDs_GM"]]},
- {ch:1,d:"2017.05.23",w:"middle",t:'Kim Lip 登場 <span class="song">Eclipse</span>',p:"三原色之紅，代表動物是貓頭鷹。〈Eclipse〉以日蝕為題，她的左眼在 MV 裡亮起異色瞳，中間地帶的故事從這裡開始。",mv:[["Eclipse", "https://www.youtube.com/watch?v=_qJEoSa3Ie0"]]},
- {d:"2017.06.26",w:"middle",t:'JinSoul 登場 <span class="song">Singing in the Rain</span>',p:"三原色之藍，代表動物是藍色鬥魚。她在雨與水族箱之間歌唱；她曾被囚禁、沾染邪惡，異色瞳讓她能瞬移，歸來是為了恢復平衡。",mv:[["Singing in the Rain", "https://www.youtube.com/watch?v=RWeyOyY_puQ"]]},
- {d:"2017.07.28",w:"middle",t:'Choerry 登場 <span class="song">Love Cherry Motion</span>',p:"紫色、果蝠。MV 裡她咬下櫻桃，穿過鏡子抵達另一個世界；她的異色瞳在右眼；她是 HyunJin 的鏡像，借著鏡子在世界之間往返。",mv:[["Love Cherry Motion", "https://www.youtube.com/watch?v=VBbeuXW8Nko"]]},
+ {ch:1,d:"2017.05.23",day:231,w:"middle",t:'Kim Lip 登場 <span class="song">Eclipse</span>',p:"三原色之紅，代表動物是貓頭鷹。〈Eclipse〉以日蝕為題，她的左眼在 MV 裡亮起異色瞳，中間地帶的故事從這裡開始。",mv:[["Eclipse", "https://www.youtube.com/watch?v=_qJEoSa3Ie0"]]},
+ {d:"2017.06.26",day:265,w:"middle",t:'JinSoul 登場 <span class="song">Singing in the Rain</span>',p:"三原色之藍，代表動物是藍色鬥魚。她在雨與水族箱之間歌唱；她曾被囚禁、沾染邪惡，異色瞳讓她能瞬移，歸來是為了恢復平衡。",mv:[["Singing in the Rain", "https://www.youtube.com/watch?v=RWeyOyY_puQ"]]},
+ {d:"2017.07.28",day:297,w:"middle",t:'Choerry 登場 <span class="song">Love Cherry Motion</span>',p:"紫色、果蝠。MV 裡她咬下櫻桃，穿過鏡子抵達另一個世界；她的異色瞳在右眼；她是 HyunJin 的鏡像，借著鏡子在世界之間往返。",mv:[["Love Cherry Motion", "https://www.youtube.com/watch?v=VBbeuXW8Nko"]]},
  {d:"2017.09.21",w:"middle",t:'ODD EYE CIRCLE 出道 <span class="song">Mix &amp; Match</span>',p:"ODD EYE CIRCLE 出道，主打〈Girl Front〉在洛杉磯拍攝，陽光與奔跑的畫面，是中間地帶最明亮的一支 MV。",mv:[["Girl Front", "https://www.youtube.com/watch?v=tyInv6RWL0Q"]]},
  {d:"2017.10.31",w:"middle",t:'ODD EYE CIRCLE 改版專輯 <span class="song">Max &amp; Match · Sweet Crazy Love</span>',p:"改版專輯《Max &amp; Match》的主打〈Sweet Crazy Love〉，整支 MV 以黑白呈現，與〈Girl Front〉的彩色形成對照。",mv:[["Sweet Crazy Love", "https://www.youtube.com/watch?v=cG7FkoNKBzI"]]},
- {ch:2,d:"2017.11.28",w:"eden",t:'Yves 登場 <span class="song">new</span>',p:"酒紅色、天鵝，yyxy 的第一位成員。官方文案寫明她離開伊甸園、墜落地球的經過；伊甸園的故事從她開始。",mv:[["new", "https://www.youtube.com/watch?v=LIDe-yTxda0"]]},
- {d:"2017.12.28",w:"eden",t:'Chuu 登場 <span class="song">Heart Attack</span>',p:"蜜桃色、企鵝。MV 裡她整支都在追逐 Yves，像賣火柴的小女孩在雪地裡看見幻象；最後向她伸手的，是來自地球的 HaSeul。",mv:[["Heart Attack", "https://www.youtube.com/watch?v=BVVfMFS3mgc"]]},
- {d:"2018.01.30",w:"eden",t:'Go Won 登場 <span class="song">One &amp; Only</span>',p:"伊甸綠、蝴蝶。她獨自住在樂園深處，看著同伴一個個離開，還在猶豫要不要跟上。",mv:[["One&Only", "https://www.youtube.com/watch?v=m5qwcYL8a0o"]]},
- {d:"2018.03.30",w:"eden",t:'Olivia Hye 登場 <span class="song">Egoist</span>',p:"銀色、狼，最後公開的成員。她是 HeeJin 的影子，也要成為自己——第一個反叛創造者的人；〈Egoist〉唱的是自我覺醒。她登場之後，十二個人到齊了。",mv:[["Egoist", "https://www.youtube.com/watch?v=UkY8HvgvBJ8"]]},
+ {ch:2,d:"2017.11.28",day:420,w:"eden",t:'Yves 登場 <span class="song">new</span>',p:"酒紅色、天鵝，yyxy 的第一位成員。官方文案寫明她離開伊甸園、墜落地球的經過；伊甸園的故事從她開始。",mv:[["new", "https://www.youtube.com/watch?v=LIDe-yTxda0"]]},
+ {d:"2017.12.28",day:450,w:"eden",t:'Chuu 登場 <span class="song">Heart Attack</span>',p:"蜜桃色、企鵝。MV 裡她整支都在追逐 Yves，像賣火柴的小女孩在雪地裡看見幻象；最後向她伸手的，是來自地球的 HaSeul。",mv:[["Heart Attack", "https://www.youtube.com/watch?v=BVVfMFS3mgc"]]},
+ {d:"2018.01.30",day:483,w:"eden",t:'Go Won 登場 <span class="song">One &amp; Only</span>',p:"伊甸綠、蝴蝶。她獨自住在樂園深處，看著同伴一個個離開，還在猶豫要不要跟上。",mv:[["One&Only", "https://www.youtube.com/watch?v=m5qwcYL8a0o"]]},
+ {d:"2018.03.30",day:542,w:"eden",t:'Olivia Hye 登場 <span class="song">Egoist</span>',p:"銀色、狼，最後公開的成員。她是 HeeJin 的影子，也要成為自己——第一個反叛創造者的人；〈Egoist〉唱的是自我覺醒。她登場之後，十二個人到齊了。",mv:[["Egoist", "https://www.youtube.com/watch?v=UkY8HvgvBJ8"]]},
  {d:"2018.05.30",w:"eden",t:'LOONA yyxy 出道 <span class="song">beauty&amp;thebeat</span>',p:"yyxy 出道，主打〈love4eva〉由 Grimes 參與製作，MV 在布達佩斯拍攝。樂園的少女們決定一起離開。",mv:[["love4eva", "https://www.youtube.com/watch?v=tIWpr3tHzII"]]},
  {d:"2018.08.07",w:"union",t:'完整體先行單曲 <span class="song">favOriTe</span>',p:"十二個人第一次同框的先行單曲，制服造型配上整齊的刀群舞，為完整體出道預熱。",mv:[["favOriTe", "https://www.youtube.com/watch?v=AFJPFfnzZ7w"]]},
- {ch:3,d:"2018.08",w:"union",t:'十二人正式出道 <span class="song">[+ +] · Hi High</span>',p:"完整體專輯 [+ +] 發行，主打〈Hi High〉，十二個人在校服造型裡一起起跳。從 HeeJin 第一次登場算起，企劃走了將近兩年。",mv:[["Hi High", "https://www.youtube.com/watch?v=846cjX0ZTrk"]]},
+ {ch:3,d:"2018.08",w:"union",t:'十二人正式出道 <span class="song">[+ +] · Hi High</span>',p:"完整體專輯 [+ +] 發行，主打〈Hi High〉，十二個人在校服造型裡一起起跳。出道前夕，官方在預告配文裡把十二位成員登場的日子一個個數出來：從 HeeJin 的第 1 天一路數下來，最後一句是——向著 LOONA 的第 684 天，Hi High。",mv:[["Hi High", "https://www.youtube.com/watch?v=846cjX0ZTrk"]]},
  {d:"2019.02.19",w:"union",t:'改版專輯 <span class="song">[X X] · Butterfly</span>',p:"改版專輯 [X X] 的主打。MV 裡世界各地的女孩在各自的城市跟著起舞，蝴蝶效應是這支 MV 的主題。",mv:[["Butterfly", "https://www.youtube.com/watch?v=XEOCbFJjRw0"]]},
  {d:"2020.02.05",w:"union",t:'第二張迷你專輯 <span class="song">[#] · So What</span>',p:"這張專輯的風格明顯轉強。2020 年 3 月 12 日，〈So What〉拿下她們出道後第一個音樂節目一位。",mv:[["So What", "https://www.youtube.com/watch?v=GEo5bmUKFvI"]]},
  {d:"2020.10.19",w:"union",t:'第三張迷你專輯 <span class="song">[12:00] · Why Not?</span>',p:"專輯名 [12:00] 指午夜十二點。英文版〈Star〉後來在美國電台播出。",mv:[["Why Not?", "https://www.youtube.com/watch?v=b6li05zh3Kg"]]},
@@ -67,9 +67,9 @@ var EVENTS=[
  {d:"2026.01 — 03",w:"reality",t:'LATENCY <span class="song">It Was Love · Late O’Clock</span>',p:"HyunJin 以樂團 LATENCY 鼓手身分出道：1 月先行單曲〈It Was Love〉，3 月首張 EP《Late O’Clock》主打〈LATENCY〉。",mv:[["It Was Love", "https://www.youtube.com/watch?v=nhDcqoetCy8", "官方 live clip"], ["LATENCY", "https://www.youtube.com/watch?v=qPWlHgx_Oc0"]]},
  {d:"2026.03 — 06",w:"reality",t:'YeoJin <span class="song">Lv1 · Lv2</span>',p:"YeoJin 以「YeoJin (L∞na)」之名發行單曲《Lv1》與《Lv2》；經紀公司說，這個名字是為了延續 LOONA 的世界與故事。",mv:[["Sugar Talk", "https://www.youtube.com/watch?v=SwqdmfItjbc"], ["Red Hot Chili Summer", "https://www.youtube.com/watch?v=Kdggz2tSGRU", "發行商頻道 MV"]]},
  {d:"2026.04.17",w:"reality",t:'Yves <span class="song">NAIL</span>',p:"Yves 發行 EP《NAIL》，主打同名曲，隨後展開歐洲與美洲巡演。",mv:[["NAIL", "https://www.youtube.com/watch?v=04l_GY_v5Wk"]]},
- {d:"2026.06 — 09",w:"reality",t:'HaSeul Solo 單曲 <span class="song">Again · Afterglow</span>',p:"HaSeul 在 6 月發行〈Again〉，9 月再發行〈Afterglow〉。",mv:[["Again", "", "官方 MV 連結未查證"], ["Afterglow", "https://www.youtube.com/watch?v=77k4AO3us_A", "官方 track video"]]},
+ {d:"2026.06 — 09",w:"reality",t:'HaSeul Solo 單曲 <span class="song">Again · Afterglow</span>',p:"HaSeul 在 6 月發行〈Again〉，9 月再發行〈Afterglow〉。",mv:[["Again", "https://www.youtube.com/watch?v=i7_ThHl2SoM"], ["Afterglow", "https://www.youtube.com/watch?v=77k4AO3us_A", "官方 track video"]]},
  {d:"2026.07 — 08",w:"reality",t:'ARTMS <span class="song">Hyper-Ego · Born Stunner · Blue Blood</span>',p:"ARTMS 發行迷你專輯《Hyper-Ego》，〈Born Stunner〉與〈Blue Blood〉雙主打，後者以官方 visualizer 呈現。",mv:[["Born Stunner", "https://www.youtube.com/watch?v=TZ_yEXvJcYA"], ["Blue Blood", "https://www.youtube.com/watch?v=5fNS_nqwVWo", "官方 visualizer"]]},
- {d:"2026.07 — 10",w:"reality",t:'Chuu <span class="song">RULE · I Love You</span>',p:"Chuu 在 7 月發行與 Heize 合作的獨立單曲〈RULE〉，10 月再發行企劃單曲〈I Love You〉。",mv:[["RULE", "", "未查得官方 MV"], ["I Love You", "", "未查得官方 MV"]]},
+ {d:"2026.07 — 10",w:"reality",t:'Chuu <span class="song">RULE · I Love You</span>',p:"Chuu 在 7 月發行與 Heize 合作的獨立單曲〈RULE〉，10 月再發行企劃單曲〈I Love You〉。",mv:[["RULE", "https://www.youtube.com/watch?v=cVA96fkEcNY"], ["I Love You", "", "無官方 MV"]]},
  {d:"2026.09",w:"reality",t:'Chuu 成立自己的公司',p:"與 ATRP 的合約結束後，Chuu 創辦了自己的公司 Chu Entertainment。"},
  {d:"2026.11.20",w:"reality",t:'Yves <span class="song">Cute &amp; Anxiety</span>',p:"先有 10 月的先行單曲〈Hysteric〉，11 月 Yves 發行 EP《Cute &amp; Anxiety》，主打〈Polaroid〉。",mv:[["Hysteric", "https://www.youtube.com/watch?v=5jvmNm73q5U"], ["Polaroid", "https://www.youtube.com/watch?v=tMaJLflRUVI"]]},
  {d:"2026.12.08",w:"reality",t:'Chuu <span class="song">Christmas Tree</span>',p:"親自參與詞曲的聖誕單曲，在自己的公司發行。",mv:[["Christmas Tree", "https://www.youtube.com/watch?v=Yvax5TzHtUs"]]}
@@ -100,11 +100,11 @@ var MEMBER_IMG=[
  {slug:"yeojin",w:1600,h:900,pos:"47% 38%",alt:"YeoJin — 綠意裡的正臉特寫，陽光落在臉上"},
  {slug:"vivi",w:1280,h:720,pos:"62% 38%",alt:"ViVi — 〈Everyday I Need You〉MV 封面：粉色長髮的正臉特寫"},
  {slug:"kimlip",w:1600,h:900,pos:"50% 42%",alt:"Kim Lip — 〈PTT〉劇照：白金長髮垂落肩頭，直視鏡頭的特寫"},
- {slug:"jinsoul",w:1600,h:900,pos:"55% 40%",alt:"JinSoul — 〈Flip That〉劇照：金髮笑著指向鏡頭，珍珠耳環輕晃"},
+ {slug:"jinsoul",w:1600,h:900,pos:"55% 44%",alt:"JinSoul — 〈Flip That〉劇照：金髮笑著指向鏡頭，珍珠耳環輕晃"},
  {slug:"choerry",w:1600,h:900,pos:"56% 42%",alt:"Choerry — 〈Flip That〉劇照：深色捲髮與粉紅格紋裙，綠色光斑裡的正臉特寫"},
  {slug:"yves",w:1600,h:900,pos:"50% 18%",alt:"Yves — 〈PTT〉劇照：牛仔套裝張開雙臂起舞，長髮飛起"},
  {slug:"chuu",w:1080,h:540,pos:"50% 36%",alt:"Chuu — 紫色與粉紅花旁，眼下點著亮片、水晶飾品的正臉特寫"},
- {slug:"gowon",w:1600,h:900,pos:"53% 40%",alt:"Go Won — 黃色碎花裙與蝴蝶髮飾，在黃色走廊裡回頭看鏡頭"},
+ {slug:"gowon",w:1334,h:750,pos:"47% 48%",alt:"Go Won — 〈TTYL〉概念照：編髮垂在肩前，戴著藍色網紗手套托著臉，頸間是珍珠項鍊"},
  {slug:"olivia-hye",w:1500,h:750,pos:"56% 38%",alt:"Olivia Hye — 〈Egoist〉時期：黑長髮與條紋上衣，藍色布幕旁的正臉特寫"}
 ];
 function memberHTML(i,sizes){
@@ -112,7 +112,7 @@ function memberHTML(i,sizes){
   return '<figure class="ph" data-label="'+phEsc(m.alt)+'"><img src="assets/images/member/'+m.slug+'.webp" srcset="assets/images/member/'+m.slug+'-640.webp 640w, assets/images/member/'+m.slug+'.webp '+m.w+'w" sizes="'+sizes+'" alt="'+phEsc(m.alt)+'" width="'+m.w+'" height="'+m.h+'" style="object-position:'+m.pos+'" loading="lazy" decoding="async" onerror="imgRetry(this)"></figure>';
 }
 var CHAPTER_IMG=["4K4b9Z9lSwc","tyInv6RWL0Q","tl-yyxy","debut12-photobook","epilogue-twelve"];
-var EVENT_IMG=["-FCYE87P5L0", "mybsDDymrsc", "tl-haseul-iceland", "thpTOAS1Vgg", "tl-love-live", "tl-vivi-need", "a6JmCdDs_GM", "tl-solo-kimlip", "tl-solo-jinsoul", "tl-solo-choerry", "tl-oec-mixmatch", "tl-oec-maxmatch", "tl-solo-yves", "tl-solo-chuu", "tl-solo-gowon", "tl-solo-hyeju", "tIWpr3tHzII", "AFJPFfnzZ7w", "846cjX0ZTrk", "XEOCbFJjRw0", "GEo5bmUKFvI", "tl-whynot", "_EEo-iE5u_A", "tnpUv1Vj5MA", "SPYX2y4NzTU", "lLug6h74acE", "tl-twelve-2023", "zero-teaser", "artms-four", "tl-black-stage", "UDxID0_A9x4", "MMK3L4W70g4", "ZBl48MK17cI", "tl-plastic-candy", "l6p8FDJqUj4", "_JgwyxF2vfE", "ljYSblGWWRc", "EqUP26j4XWU", "JRbXa1w-Pa8", "AdFtOCtmq-Q", "LFlyELZqdGI", "MMK3L4W70g4", "EL-Zl-1qy6o", "UWyw9wTPgv4", "NhoZ_BYqp0I", "5jnCFHp7aAc", "D-w2HwG18vg", "tl-white-cat", "BaY0GST877o", "5t_JPo891kI", "MlI5f90ZBPM", "Pg8iWFWPjN0", "J3WxAEN2Ow4", "tl-gowon-yeojin", "qPWlHgx_Oc0", "Kdggz2tSGRU", "04l_GY_v5Wk", "77k4AO3us_A", "TZ_yEXvJcYA", "J3WxAEN2Ow4", "ZBl48MK17cI", "tMaJLflRUVI", "Yvax5TzHtUs"];
+var EVENT_IMG=["-FCYE87P5L0", "mybsDDymrsc", "tl-haseul-iceland", "thpTOAS1Vgg", "tl-love-live", "tl-vivi-need", "a6JmCdDs_GM", "tl-solo-kimlip", "tl-solo-jinsoul", "tl-solo-choerry", "tl-oec-mixmatch", "tl-oec-maxmatch", "tl-solo-yves", "tl-solo-chuu", "tl-solo-gowon", "tl-solo-hyeju", "tIWpr3tHzII", "AFJPFfnzZ7w", "846cjX0ZTrk", "XEOCbFJjRw0", "GEo5bmUKFvI", "tl-whynot", "_EEo-iE5u_A", "tnpUv1Vj5MA", "SPYX2y4NzTU", "lLug6h74acE", "tl-chuu-bbc", "zero-teaser", "artms-four", "tl-twelve-backstage", "UDxID0_A9x4", "MMK3L4W70g4", "ZBl48MK17cI", "tl-plastic-candy", "l6p8FDJqUj4", "_JgwyxF2vfE", "ljYSblGWWRc", "EqUP26j4XWU", "JRbXa1w-Pa8", "AdFtOCtmq-Q", "LFlyELZqdGI", "MMK3L4W70g4", "EL-Zl-1qy6o", "UWyw9wTPgv4", "NhoZ_BYqp0I", "5jnCFHp7aAc", "D-w2HwG18vg", "tl-white-cat", "BaY0GST877o", "5t_JPo891kI", "MlI5f90ZBPM", "Pg8iWFWPjN0", "J3WxAEN2Ow4", "tl-gowon-yeojin", "qPWlHgx_Oc0", "Kdggz2tSGRU", "04l_GY_v5Wk", "77k4AO3us_A", "TZ_yEXvJcYA", "J3WxAEN2Ow4", "tl-chu-entertainment", "tMaJLflRUVI", "Yvax5TzHtUs"];
 var ROUTE_IMG=["Pg8iWFWPjN0","qPWlHgx_Oc0","77k4AO3us_A","Kdggz2tSGRU","MMK3L4W70g4","MlI5f90ZBPM","vx_Odm5q_kQ","03pOwBH_ML8","tMaJLflRUVI","J3WxAEN2Ow4","_JgwyxF2vfE","AdFtOCtmq-Q"];
 function phEsc(v){return String(v).replace(/[&<>"']/g,function(ch){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];});}
 var SD_MV={"GEo5bmUKFvI":1,"RWeyOyY_puQ":1,"VBbeuXW8Nko":1,"ZNcBZM5SvbY":1,"thpTOAS1Vgg":1};
@@ -123,13 +123,13 @@ var HD_IMG={
   "4K4b9Z9lSwc":{src:"assets/images/unit/loona13-denim-four.webp",srcset:"assets/images/unit/loona13-denim-four-450.webp 450w, assets/images/unit/loona13-denim-four.webp 900w",w:900,h:600,alt:"LOONA 1/3 — Love & Live 牛仔制服四人照"},
   "a6JmCdDs_GM":{src:"assets/images/unit/loona13-evil.webp",srcset:"assets/images/unit/loona13-evil-640.webp 640w, assets/images/unit/loona13-evil.webp 930w",w:930,h:477},
   "tl-gowon-yeojin":{src:"assets/images/timeline/gowon-yeojin-2026.webp",srcset:"assets/images/timeline/gowon-yeojin-2026-640.webp 640w, assets/images/timeline/gowon-yeojin-2026.webp 1080w",w:1080,h:607,alt:"Go Won 與 YeoJin 穿著白色韓服對鏡自拍，一人拿著手機、一人比 V"},
-  "tl-twelve-2023":{src:"assets/images/timeline/twelve-2023.webp",srcset:"assets/images/timeline/twelve-2023-640.webp 640w, assets/images/timeline/twelve-2023.webp 1000w",w:1000,h:562,alt:"十二人完整體合照：身穿薄荷綠與薰衣草紫舞台裝，在白牆前一字排開擺 pose"},
+  "tl-chuu-bbc":{src:"assets/images/timeline/chuu-bbc-heart.webp",srcset:"assets/images/timeline/chuu-bbc-heart-400.webp 400w, assets/images/timeline/chuu-bbc-heart.webp 580w",w:580,h:326,alt:"Chuu 穿黑色短版上衣，在 BlockBerry Creative 與 LOONA 背景牆前雙手比心"},
   "tl-whynot":{src:"assets/images/timeline/whynot.webp",srcset:"assets/images/timeline/whynot-640.webp 640w, assets/images/timeline/whynot.webp 1280w",w:1280,h:720,alt:"〈Why Not?〉MV 劇照：紅藍燈光下，臉上貼著水鑽的正臉特寫"},
   "tl-oec-maxmatch":{src:"assets/images/timeline/oec-maxmatch.webp",srcset:"assets/images/timeline/oec-maxmatch-640.webp 640w, assets/images/timeline/oec-maxmatch.webp 1600w",w:1600,h:900,alt:"ODD EYE CIRCLE《Max & Match》宣傳照：Kim Lip、JinSoul 與 Choerry 黑衣站在塗鴉鐵捲門前"},
   "tl-vivi-need":{src:"assets/images/timeline/vivi-need.webp",srcset:"assets/images/timeline/vivi-need-640.webp 640w, assets/images/timeline/vivi-need.webp 1280w",w:1280,h:720,alt:"ViVi — 〈Everyday I Need You〉MV 封面：粉色長髮的正臉特寫"},
   "tl-haseul-iceland":{src:"assets/images/timeline/haseul-iceland.webp",srcset:"assets/images/timeline/haseul-iceland-640.webp 640w, assets/images/timeline/haseul-iceland.webp 1214w",w:1214,h:682,alt:"HaSeul〈Let Me In〉冰島劇照：紅衣坐在車裡，望向窗外的雪原與山"},
   "tl-yyxy":{src:"assets/images/timeline/yyxy-tram.webp",srcset:"assets/images/timeline/yyxy-tram-640.webp 640w, assets/images/timeline/yyxy-tram.webp 900w",w:900,h:506,alt:"LOONA yyxy 宣傳照：Yves、Chuu、Go Won 與 HyeJu 穿黃色格紋套裝站在電車站月台上，黃色電車在身旁"},
-  "tl-love-live":{src:"assets/images/timeline/earth-five-pink.webp",srcset:"assets/images/timeline/earth-five-pink-640.webp 640w, assets/images/timeline/earth-five-pink.webp 1079w",w:1079,h:606,alt:"LOONA 1/3 與 YeoJin 五人穿粉紅與白色造型並肩站立"},
+  "tl-love-live":{src:"assets/images/timeline/love-live-hk.webp",srcset:"assets/images/timeline/love-live-hk-640.webp 640w, assets/images/timeline/love-live-hk.webp 900w",w:900,h:506,alt:"LOONA 1/3 四人穿印花裙站在香港街頭，身後是電車軌道與樓宇"},
   "tl-oec-mixmatch":{src:"assets/images/timeline/oec-mixmatch-sofa.webp",srcset:"assets/images/timeline/oec-mixmatch-sofa-640.webp 640w, assets/images/timeline/oec-mixmatch-sofa.webp 1118w",w:1118,h:628,alt:"ODD EYE CIRCLE《Mix & Match》宣傳照：Kim Lip、JinSoul 與 Choerry 坐在深色花紋沙發上，穿巴洛克印花上衣"},
   "tl-solo-kimlip":{src:"assets/images/timeline/solo-kimlip.webp",srcset:"assets/images/timeline/solo-kimlip-640.webp 640w, assets/images/timeline/solo-kimlip.webp 1280w",w:1280,h:720,alt:"Kim Lip〈Eclipse〉MV 封面：黑白畫面裡躺在白色圓台上，一隻手向空中伸展"},
   "tl-solo-jinsoul":{src:"assets/images/timeline/solo-jinsoul.webp",srcset:"assets/images/timeline/solo-jinsoul-640.webp 640w, assets/images/timeline/solo-jinsoul.webp 1280w",w:1280,h:720,alt:"JinSoul〈Singing in the Rain〉舞台照：藍色背景與歌名手寫字前，戴著黑色長手套起舞"},
@@ -140,7 +140,8 @@ var HD_IMG={
   "tl-solo-hyeju":{src:"assets/images/timeline/solo-hyeju.webp",srcset:"assets/images/timeline/solo-hyeju-640.webp 640w, assets/images/timeline/solo-hyeju.webp 1050w",w:1050,h:590,alt:"HyeJu〈Egoist〉MV 封面：粉紅背景前，拿著紅蘋果遮住嘴的正臉特寫"},
   "debut12-photobook":{src:"assets/images/timeline/debut12-photobook.webp",srcset:"assets/images/timeline/debut12-photobook-640.webp 640w, assets/images/timeline/debut12-photobook.webp 1100w",w:1100,h:618,alt:"出道專輯 [+ +] 寫真集裡的十二人合照：穿白襯衫與黑裙，在月亮窗邊或站或坐，左側印著曲目表"},
   "epilogue-twelve":{src:"assets/images/timeline/epilogue-twelve.webp",srcset:"assets/images/timeline/epilogue-twelve-640.webp 640w, assets/images/timeline/epilogue-twelve.webp 1600w",w:1600,h:900,alt:"十二人完整體合照：穿格紋與深色不對稱造型，在黑底前一字排開直視鏡頭"},
-  "tl-black-stage":{src:"assets/images/timeline/black-stage.webp",srcset:"assets/images/timeline/black-stage-640.webp 640w, assets/images/timeline/black-stage.webp 1600w",w:1600,h:900,alt:"成員們穿黑色舞台裝在灰牆前合照，前排蹲坐、後排站立，多人對鏡頭比 V"},
+  "tl-twelve-backstage":{src:"assets/images/timeline/twelve-backstage.webp",srcset:"assets/images/timeline/twelve-backstage-640.webp 640w, assets/images/timeline/twelve-backstage.webp 1200w",w:1200,h:675,alt:"十二人穿黑色舞台裝在後台自拍，擠在一起對鏡頭比 V、托臉"},
+  "tl-chu-entertainment":{src:"assets/images/timeline/chu-entertainment.webp",srcset:"assets/images/timeline/chu-entertainment-640.webp 640w, assets/images/timeline/chu-entertainment.webp 1280w",w:1280,h:720,alt:"Chu Entertainment 標誌：白色背景中央是小蛇盤成的圖案，下方手寫著 Chu entertainment"},
   "tl-plastic-candy":{src:"assets/images/timeline/plastic-candy.webp",srcset:"assets/images/timeline/plastic-candy-640.webp 640w, assets/images/timeline/plastic-candy.webp 1200w",w:1200,h:675,alt:"HaSeul〈Plastic Candy〉宣傳照：花布背景前手持透明玻璃球靠近嘴邊，右側印著 plastic candy 字樣"},
   "tl-white-cat":{src:"assets/images/timeline/white-cat-cover.webp",srcset:"assets/images/timeline/white-cat-cover-640.webp 640w, assets/images/timeline/white-cat-cover.webp 1280w",w:1280,h:720,alt:"Yves〈White Cat〉官方 MV 封面：深色制服外套配格紋領帶，側躺在白色背景前一手扶頭看向鏡頭"}
 };
@@ -170,7 +171,7 @@ EVENTS.forEach(function(e,ei){
                :'<span>〈'+phEsc(m[0])+'〉<span>'+phEsc(m[2]||"無官方 MV")+'</span></span>';
   }).join("")+'</div>';}
   html+='<article class="ev reveal" data-w="'+e.w+'" style="--dc:'+DC[e.w]+'">'+phHTML(EVENT_IMG[ei],alt)
-    +'<div><div class="date">'+e.d+'</div><h3>'+e.t+'<span class="tag">'+TAG[e.w]+'</span></h3><p>'+e.p+'</p>'+mvHtml+'</div></article>';
+    +'<div><div class="date">'+e.d+(e.day?'<span class="ev-day">684 天倒數的第 '+e.day+' 天</span>':"")+'</div><h3>'+e.t+'<span class="tag">'+TAG[e.w]+'</span></h3><p>'+e.p+'</p>'+mvHtml+'</div></article>';
 });
 tl.innerHTML=html;
 
@@ -206,7 +207,7 @@ orbit.innerHTML=MEMBERS.map(function(m,i){
     +memberHTML(i,"(max-width:560px) 46vw, (max-width:860px) 31vw, 280px")
     +'<div class="nm-row"><span class="orb"></span><span class="nm">'+m.n+'<small>'+m.kr+'</small></span></div><div class="meta">'+m.cn+' · '+m.a+'</div><div class="img-line">'+IMAGERY[i]+'</div></button>';
 }).join("");
-var PERSONA=["外號「檀君」與 Heekkie，第一位公開的成員。看似高冷，熟了卻有點傻氣又健忘，偏偏記得住成員們的小事；好勝心強，認定的事就做到底。歌舞、rap 都能站中心，吉他、鋼琴、畫畫、烘焙也難不倒她，平板撐一撐就是五分鐘。", "外號「HyunJin-bot」與 BreadJin，一張貓相，話不多、笑點卻很冷。學生時代參加過足球、籃球與網球社，運動神經出眾，還能徒手掰開蘋果。熱愛麵包到會認真分析味道，後來真的成了樂團鼓手，沉穩裡藏著反差。", "外號「Harvard」，是 LOONA 與 1/3 的隊長，溫柔可靠，成員有事常先找她。原本想進大學讀歌劇，試唱 IU 的〈Friday〉被相中；鋼琴、吉他都會，英文也流利。代表動物是白鳥，她卻怕鳥也怕水，尤其怕鴿子。", "外號 Bean，團裡最小的妹妹，嗓門卻是宿舍裡數一數二大。活潑吵鬧、笑點低，愛鬧 Choerry，嗓音甜中帶沙啞，唱歌與 rap 都分得到段落。她會替成員做手鍊、塗指甲，青蛙跳也跳得遠，是大家的開心果。", "外號 BB Cream、「健康媽媽」，來自香港，十七歲就以 Viian Wong 之名做模特兒。說話慢、偏愛先聽別人說，粵語與普通話是母語，韓文也是一點一點練出來的。特技是料理，餃子、炒菜與麵食都拿手，常下廚把食物分給成員。", "外號 Dong Dong、KimLipstick，是 ODD EYE CIRCLE 的隊長，話多又直爽。鋼琴、小提琴、吉他都會，游泳也擅長；舞台上氣場全開，私下卻是搞笑擔當。模仿 HeeJin 走路是她的拿手好戲，笑點常常出其不意。", "外號 Jindollie，看似高冷，其實心軟又愛說話，在安靜的成員身邊尤其停不下來。鋼琴學了九年，低沉 rap 與清亮歌聲並存，還會剪 vlog、模仿哆啦A夢。好勝又愛吃，辣炒年糕與拉麵是她的命，定下的目標多半會做到。", "藝名來自本名崔藝冧的連讀，座右銘是「正能量總有辦法」。她是成員口中最開朗的一個，舞跳得俐落，也參與過〈Butterfly〉的編舞。諷刺的是她不愛吃櫻桃，倒是喜歡收集筆、彈鋼琴，還愛裝飾日記。", "外號 Hasu，練習生時期只有三週，舞蹈實力卻屬頂尖，是 yyxy 的隊長。沉穩有主見，愛讀書、愛思考，成員把她當偶像，她卻常躲在角落觀察大家。她參與過〈Playback〉的作詞，Solo 之後更把想說的話寫進自己的歌裡。", "「Chuu Heart」本尊，明亮黏人、表情豐富，發明的愛心手勢紅遍全球。唱功強、綜藝感十足，走到哪裡都像太陽；私下練了七八年跆拳道，是三段黑帶。2026 年她成立自己的公司 Chu Entertainment，熱鬧底下其實很有主見。", "外號 ChaCha、「ASMR」與「TV Driver」，聲音輕柔到常被成員模仿。看似嬌小安靜，主見卻堅定，時間感比別人慢半拍，吃飯也慢。愛打任天堂遊戲、寫日記，還愛逗 Yves 與 Chuu、偷吃 HyeJu 的小菜。", "外號「狼」，舞台上冷冽強勢，私下安靜害羞，說話直、不愛撒嬌。傳說練習生僅一天便出道，跳舞的力量感卻十足，低音也很抓耳。她不愛珍珠奶茶，倒是愛泡菜料理與打遊戲，休假只想好好休息。"];
+var PERSONA=["外號「檀君」與 Heekkie，第一位公開的成員。看似高冷，熟了卻有點傻氣又健忘，偏偏記得住成員們的小事；好勝心強，認定的事就做到底。歌舞、rap 都能站中心，吉他、鋼琴、畫畫、烘焙也難不倒她，平板撐一撐就是五分鐘。", "外號「HyunJin-bot」與 BreadJin，一張貓相，話不多、笑點卻很冷。學生時代參加過足球、籃球與網球社，運動神經出眾，還能徒手掰開蘋果。熱愛麵包到會認真分析味道，後來真的成了樂團鼓手，沉穩裡藏著反差。", "外號「Harvard」，是 LOONA 與 1/3 的隊長，溫柔可靠，成員有事常先找她。原本想進大學讀歌劇，試唱 IU 的〈Friday〉被相中；鋼琴、吉他都會，英文也流利。代表動物是白鳥，她卻怕鳥也怕水，尤其怕鴿子。", "外號 Bean，團裡最小的妹妹，嗓門卻是宿舍裡數一數二大。活潑吵鬧、笑點低，愛鬧 Choerry，嗓音甜中帶沙啞，唱歌與 rap 都分得到段落。她會替成員做手鍊、塗指甲，青蛙跳也跳得遠，是大家的開心果。", "外號 BB Cream、「健康媽媽」，來自香港，十七歲就以 Viian Wong 之名做模特兒。說話慢、偏愛先聽別人說，粵語與普通話是母語，韓文也是一點一點練出來的。特技是料理，餃子、炒菜與麵食都拿手，常下廚把食物分給成員。", "外號 Dong Dong、KimLipstick，是 ODD EYE CIRCLE 的隊長，話多又直爽。鋼琴、小提琴、吉他都會，游泳也擅長；舞台上氣場全開，私下卻是搞笑擔當。模仿 HeeJin 走路是她的拿手好戲，笑點常常出其不意。", "外號 Jindollie，看似高冷，其實心軟又愛說話，在安靜的成員身邊尤其停不下來。鋼琴學了九年，低沉 rap 與清亮歌聲並存，還會剪 vlog、模仿哆啦A夢。好勝又愛吃，辣炒年糕與拉麵是她的命，定下的目標多半會做到。", "藝名來自本名崔藝冧的連讀，座右銘是「正能量總有辦法」。她是成員口中最開朗的一個，舞跳得俐落，也參與過〈Butterfly〉的編舞。諷刺的是她不愛吃櫻桃，倒是喜歡收集筆、彈鋼琴，還愛裝飾日記。", "外號 Hasu，練習生時期只有三週，舞蹈實力卻屬頂尖，是 yyxy 的隊長。沉穩有主見，愛讀書、愛思考，成員把她當偶像，她卻常躲在角落觀察大家。她參與過〈Playback〉的作詞，Solo 之後更把想說的話寫進自己的歌裡。", "「Chuu Heart」本尊，明亮黏人、表情豐富，發明的愛心手勢紅遍全球。唱功強、綜藝感十足，走到哪裡都像太陽；私下練了七八年跆拳道，是三段黑帶。2026 年她成立自己的公司 Chu Entertainment，熱鬧底下其實很有主見。", "外號 ChaCha、「ASMR」與「TV Driver」，聲音輕柔到常被成員模仿。看似嬌小安靜，主見卻堅定，時間感比別人慢半拍，吃飯也慢。愛打任天堂遊戲、寫日記，還愛逗 Yves 與 Chuu、偷吃 HyeJu 的小菜。", "外號「狼」，舞台上冷冽強勢，私下安靜害羞，說話直、不愛撒嬌。練習生時期只有一天便出道，跳舞的力量感卻十足，低音也很抓耳。她不愛珍珠奶茶，倒是愛泡菜料理與打遊戲，休假只想好好休息。"];
 function showMember(i){
   var m=MEMBERS[i];
   document.querySelectorAll(".member").forEach(function(el,j){el.classList.toggle("on",j===i)});
@@ -702,14 +703,20 @@ function fitCanvas(cv){
     if(!w||!h)return;
     if(w!==lastW||h!==lastH){lastW=w;lastH=h;measure();}
     /* 安全矩形：星球中心只能在這裡面移動。
-       左右留最寬標籤半寬＋14，星球在最左／最右時標籤置於其上／下仍完整入畫；
+       左右只留星球本體加光暈的邊距，讓軌道盡量往兩側展開；
+       標籤出現時由下方 clamp 收回畫布內，不必為它預留半寬。
        上留標籤高度，下留標籤＋底部說明牌。軌道以安全矩形中心為圓心。 */
-    var padX=Math.ceil(maxLabHalf)+14,padTop=50,padBottom=capH+56;
+    var small=w<560;
+    var padX=28,padTop=small?36:44,padBottom=capH+(small?42:50);
     var cx=w/2,cy=(padTop+(h-padBottom))/2;
-    /* 縱半徑封頂不超過橫半徑：窄畫面（手機）上軌道收成正圓，
-       不被畫布高度縱向拉長；寬畫面本來縱半徑就較小，不受影響 */
-    var maxRx=Math.max(56,w/2-padX);
-    var maxRy=Math.min(maxRx,Math.max(56,(h-padTop-padBottom)/2));
+    /* 手機與電腦同一形狀：軌道固定為左右扁的橢圓（橫縱半徑比 2.0），
+       在安全矩形內取能放下的最大一圈；窄畫面靠較小的上下留邊，
+       不再把軌道收成正圓，寬畫面也不因畫布比例變得更扁或更圓 */
+    var ELLIPSE=2.0;
+    var availRx=Math.max(56,w/2-padX);
+    var availRy=Math.max(32,(h-padTop-padBottom)/2);
+    var maxRx=Math.min(availRx,availRy*ELLIPSE);
+    var maxRy=maxRx/ELLIPSE;
     rings.forEach(function(r,i){
       r.style.width=(maxRx*RATIO[i]*2)+"px";r.style.height=(maxRy*RATIO[i]*2)+"px";
       r.style.left=cx+"px";r.style.top=cy+"px";
@@ -841,84 +848,107 @@ document.getElementById("routes").innerHTML=MEMBERS.map(function(m,i){
 document.querySelectorAll("#routes .reveal").forEach(observeReveal);sweepReveal();
 
 
-/* ===== 收藏牆 ===== */
-var CTYPE={mv:"MV",stage:"舞台",material:"物料"};
-var COLLECTION=[
- {t:"mv",title:"LOONA《Butterfly》MV",sub:"2019 · [X X]",note:"副歌段落把鏡頭切給世界各地的女孩，她們在各自的城市跳同一支舞。許多人是從這支 MV 認識 LOONA 的。",c:"#a78bfa",link:"https://www.youtube.com/watch?v=XEOCbFJjRw0"},
- {t:"mv",title:"LOONA《Hi High》MV",sub:"2018 · [+ +] 完整體出道",note:"完整體出道主打。校服造型與奔跑的畫面，是許多人對 LOONA 的第一印象。",c:"#ff7eb6",link:"https://www.youtube.com/watch?v=846cjX0ZTrk"},
- {t:"stage",title:"Queendom 2 決賽〈POSE〉",sub:"2022 · Mnet",note:"Queendom 2 決賽舞台，數位分數第一，最終拿到亞軍。她們以反派造型登場，是節目裡最常被重看的舞台之一。",c:"#f5c97b",link:"https://www.youtube.com/embed/91-yYCEPpKI"},
- {t:"mv",title:"LOONA《favOriTe》MV",sub:"2018 · 首支十二人單曲",note:"完整體先行單曲，制服造型配上整齊的刀群舞。出道前先用這支 MV 讓十二個人同框。",c:"#7cc4ff",link:"https://www.youtube.com/watch?v=AFJPFfnzZ7w"},
- {t:"mv",title:"LOONA《PTT (Paint The Town)》MV",sub:"2021 · [&]",note:"HaSeul 回歸後的第一張完整體專輯主打，也是 LOONA 播放量最高的 MV。",c:"#e8344a",link:"https://www.youtube.com/watch?v=_EEo-iE5u_A"},
- {t:"stage",title:"Queendom 2〈Butterfly〉重編舞台",sub:"2022 · FANtastic Queendom",note:"FANtastic Queendom 的粉絲票選舞台，把〈Butterfly〉的編舞擴編重排。",c:"#9b5de5",link:"https://www.youtube.com/embed/aXaHB4gGAys"},
- {t:"mv",title:"ODD EYE CIRCLE《Girl Front》MV",sub:"2017 · Mix & Match",note:"在洛杉磯拍攝，陽光與奔跑的畫面。ODD EYE CIRCLE 的出道主打。",c:"#57cc99",link:"https://www.youtube.com/watch?v=tyInv6RWL0Q"},
- {t:"mv",title:"ODD EYE CIRCLE《Sweet Crazy Love》MV",sub:"2017 · Max & Match",note:"改版專輯 Max &amp; Match 的主打，整支 MV 以黑白呈現，與〈Girl Front〉的彩色形成對照。",c:"#c4b5fd",link:"https://www.youtube.com/watch?v=cG7FkoNKBzI"},
- {t:"mv",title:"LOONA yyxy《love4eva》MV",sub:"2018 · beauty&thebeat feat. Grimes",note:"在布達佩斯的學校建築裡拍攝，由 Grimes 參與製作。yyxy 的出道主打。",c:"#ff9ec4",link:"https://www.youtube.com/watch?v=tIWpr3tHzII"},
- {t:"mv",title:"Kim Lip《Eclipse》MV",sub:"2017 · Solo 登場",note:"以日蝕為題的 Solo 登場曲。MV 裡 Kim Lip 的左眼亮起異色瞳，中間地帶的故事從這裡開始。",c:"#e8344a",link:"https://www.youtube.com/watch?v=_qJEoSa3Ie0"},
- {t:"mv",title:"JinSoul《Singing in the Rain》MV",sub:"2017 · Solo 登場",note:"JinSoul 在雨與水族箱之間歌唱，藍色鬥魚在畫面裡游動。她的代表色與動物都在這支 MV 裡。",c:"#3b82f6",link:"https://www.youtube.com/watch?v=RWeyOyY_puQ"},
- {t:"mv",title:"Choerry《Love Cherry Motion》MV",sub:"2017 · Solo 登場",note:"Choerry 咬下櫻桃，穿過鏡子去另一個世界；紫色調的畫面是這支 MV 的標誌。",c:"#9b5de5",link:"https://www.youtube.com/watch?v=VBbeuXW8Nko"},
- {t:"mv",title:"Chuu《Heart Attack》MV",sub:"2017 · Solo 登場",note:"Chuu 整支 MV 都在追逐 Yves，喜劇感十足，結尾卻落在雪地裡。LOONA 播放量最高的個人 MV 之一。",c:"#ffb59e",link:"https://www.youtube.com/watch?v=BVVfMFS3mgc"},
- {t:"mv",title:"Olivia Hye《Egoist》MV",sub:"2018 · 第十二位登場",note:"最後一位成員的登場曲，JinSoul 參與合唱。她公開之後，十二個人到齊。",c:"#c0c6d4",link:"https://www.youtube.com/watch?v=UkY8HvgvBJ8"},
- {t:"material",img:"AFJPFfnzZ7w",title:"LOONA TV",sub:"2016–2022 · 數百集幕後",note:"幕後花絮系列，記錄各地拍攝的日常與成員相處的樣子，累積了數百集。",c:"#7ee2a8"},
- {t:"material",img:"846cjX0ZTrk",title:"「Stan LOONA」",sub:"2017–2018 · 粉絲文化名梗",note:"國際粉絲在完整體出道前就把這句話刷遍社群，後來成了 K-pop 粉絲文化裡常被提起的梗。",c:"#ffd23e"},
- {t:"material",img:"4K4b9Z9lSwc",title:"LOONA 1/3《Love & Live》時期物料",sub:"2017 · 地球小分隊",note:"LOONA 1/3 時期在巴黎、東京、冰島與香港拍下的物料，記錄地球小分隊的日常。",c:"#57cc99"}
-];
+/* ===== Orbit 的話：純文字卡片牆，投稿先審後顯 ===== */
 function esc(s){return String(s).replace(/[&<>"']/g,function(ch){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];});}
+var WORD_COLORS=["#ff7eb6","#a78bfa","#7cc4ff","#f5c97b","#7ee2a8","#ff9ec4"];
+/* 例卡片：牆上還沒有投稿時留一張，給訪客看卡片的樣子 */
+var WORD_SEEDS=[
+ {period:"入坑故事",text:"可以這樣寫：第一次聽到〈Butterfly〉，副歌一起來就回不去了，那天晚上把 MV 一支支補到半夜。"}
+];
 var wall=document.getElementById("wall");
-var KNOWN_IMG={};
-EVENTS.forEach(function(e){(e.mv||[]).forEach(function(m){var v=ytId(m[1]);if(v)KNOWN_IMG[v]=1;});});
-COLLECTION.forEach(function(it){var v=ytId(it.link);if(v)KNOWN_IMG[v]=1;if(it.img)KNOWN_IMG[it.img]=1;});
-function pinHTML(item,i){
-  var link=item.link?'<a class="open" href="'+esc(item.link)+'" target="_blank" rel="noopener">打開收藏 ↗</a>':"";
-  var vid=item.img||ytId(item.link);
-  var img=phHTML(vid&&KNOWN_IMG[vid]?vid:"",item.title.replace(/[《》「」]/g," "));
-  return '<article class="pin" data-t="'+item.t+'" style="--cc:'+item.c+';--pd:'+((i%6)*0.08)+'s">'
-   +img+'<span class="ptype">'+CTYPE[item.t]+'</span><h3>'+esc(item.title)+'</h3>'
-   +(item.sub?'<div class="psub">'+esc(item.sub)+'</div>':"")
-   +(item.note?'<p>'+esc(item.note)+'</p>':"")+link+'</article>';
+var wallStatus=document.getElementById("wallStatus");
+function wordCardHTML(item,i,seed){
+  var name=String(item.name||"").trim();
+  var period=String(item.period||"").trim();
+  /* 訪客寫的文字原樣顯示，不進翻譯層；例與「匿名 Orbit」才跟著語言走 */
+  var raw=seed?"":' data-no-i18n';
+  var top="";
+  if(period)top+='<span class="m-period"'+raw+'>'+esc(period)+'</span>';
+  if(seed)top+='<span class="m-badge">例</span>';
+  var nameHTML=seed?'<span>例</span>':(name?'<span data-no-i18n>'+esc(name)+'</span>':'<span>匿名 Orbit</span>');
+  return '<article class="mcard'+(seed?" seed":"")+'" style="--cc:'+WORD_COLORS[i%WORD_COLORS.length]+';--pd:'+((i%6)*0.08)+'s">'
+    +(top?'<div class="m-top">'+top+'</div>':"")
+    +'<p class="m-text"'+raw+'>'+esc(item.text)+'</p>'
+    +'<div class="m-name">— '+nameHTML+'</div></article>';
 }
-function renderWall(){wall.innerHTML=COLLECTION.map(pinHTML).join("");}
-renderWall();
-document.querySelectorAll(".cfilter").forEach(function(b){
-  b.addEventListener("click",function(){
-    document.querySelectorAll(".cfilter").forEach(function(x){x.classList.remove("on");});
-    b.classList.add("on");
-    var f=b.getAttribute("data-cf");
-    wall.querySelectorAll(".pin").forEach(function(el){
-      el.classList.toggle("hide",!(f==="all"||el.getAttribute("data-t")===f));
+function renderSeeds(){
+  wall.innerHTML=WORD_SEEDS.map(function(it,i){return wordCardHTML(it,i,true);}).join("");
+  wallStatus.textContent="";
+  wallStatus.hidden=true;
+}
+function renderWords(items){
+  wall.innerHTML=items.map(function(it,i){return wordCardHTML(it,i,false);}).join("");
+  wallStatus.textContent="";
+  wallStatus.hidden=true;
+}
+/* 已審核的卡片由同源後端提供；拿不到就顯示例，不假裝牆上有投稿 */
+function loadWords(){
+  if(!window.fetch){renderSeeds();return;}
+  var ctrl=("AbortController" in window)?new AbortController():null;
+  var timer=ctrl?setTimeout(function(){ctrl.abort();},8000):null;
+  fetch("/api/memories",{headers:{"Accept":"application/json"},signal:ctrl?ctrl.signal:undefined})
+    .then(function(r){if(!r.ok)throw new Error("bad status");return r.json();})
+    .then(function(data){
+      if(timer)clearTimeout(timer);
+      var items=Array.isArray(data)?data:(data&&(data.memories||data.items));
+      if(!Array.isArray(items))throw new Error("bad shape");
+      items=items.filter(function(it){return it&&typeof it.text==="string"&&it.text.trim();})
+        .slice(0,200)
+        .map(function(it){return{
+          name:String(it.name||"").trim().slice(0,60),
+          period:String(it.period||"").trim().slice(0,60),
+          text:it.text.trim().slice(0,1000)
+        };});
+      if(items.length)renderWords(items);
+      else renderSeeds();
+    })
+    .catch(function(){
+      if(timer)clearTimeout(timer);
+      renderSeeds();
     });
-  });
-});
-var PIN_COLORS=["#ff7eb6","#a78bfa","#7cc4ff","#f5c97b","#7ee2a8","#ff9ec4"];
-document.getElementById("addForm").addEventListener("submit",function(e){
+}
+loadWords();
+
+var wordsForm=document.getElementById("wordsForm");
+var wordsMsg=document.getElementById("wordsMsg");
+var wordsSubmit=document.getElementById("wordsSubmit");
+var fText=document.getElementById("fText");
+var charCount=document.getElementById("charCount");
+function updateCount(){charCount.textContent=fText.value.length+" / 500";}
+fText.addEventListener("input",updateCount);
+updateCount();
+function setWordsMsg(text,isErr){
+  wordsMsg.textContent=text;
+  wordsMsg.classList.toggle("err",!!isErr);
+}
+wordsForm.addEventListener("submit",function(e){
   e.preventDefault();
-  var title=document.getElementById("fTitle").value.trim();
-  if(!title)return;
-  var link=document.getElementById("fLink").value.trim();
-  if(link&&!/^https?:\/\//i.test(link))link="";
-  COLLECTION.unshift({
-    t:document.getElementById("fType").value,title:title,sub:"Orbit 新釘上的收藏",
-    note:document.getElementById("fNote").value.trim(),
-    c:PIN_COLORS[Math.floor(Math.random()*PIN_COLORS.length)],link:link||undefined
-  });
-  renderWall();
-  document.querySelector('.cfilter[data-cf="all"]').click();
-  e.target.reset();
-  document.getElementById("addMsg").textContent="釘好了 ✦ 它已經在牆上了。";
-});
-document.getElementById("copyList").addEventListener("click",function(){
-  var tr=window.__i18nTr||function(s){return s;};
-  var text=tr("LOONA Space 收藏牆")+"\n"+COLLECTION.map(function(it){
-    return "【"+tr(CTYPE[it.t])+"】"+it.title+(it.sub?"（"+tr(it.sub)+"）":"")+(it.link?" "+it.link:"")+(it.note?" — "+tr(it.note):"");
-  }).join("\n");
-  var msg=document.getElementById("addMsg");
-  function done(){msg.textContent="清單複製好了，可以分享給其他 Orbit ✦";}
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(text).then(done,function(){msg.textContent="複製失敗，請再試一次。";});
-  }else{
-    var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);
-    ta.select();try{document.execCommand("copy");done();}catch(err){msg.textContent="複製失敗，請再試一次。";}
-    document.body.removeChild(ta);
-  }
+  var text=fText.value.trim();
+  if(!text){setWordsMsg("先寫一點什麼吧。",true);fText.focus();return;}
+  var payload={
+    name:document.getElementById("fName").value.trim().slice(0,30),
+    period:document.getElementById("fPeriod").value.trim().slice(0,30),
+    text:text.slice(0,500)
+  };
+  wordsSubmit.disabled=true;
+  wordsSubmit.textContent="送出中……";
+  setWordsMsg("",false);
+  function done(){wordsSubmit.disabled=false;wordsSubmit.textContent="送出這段話";}
+  function fail(){setWordsMsg("送不出去，請稍後再試一次。",true);done();}
+  if(!window.fetch){fail();return;}
+  fetch("/api/memories",{
+    method:"POST",
+    headers:{"Content-Type":"application/json","Accept":"application/json"},
+    body:JSON.stringify(payload)
+  })
+    .then(function(r){if(!r.ok)throw new Error("bad status");})
+    .then(function(){
+      wordsForm.reset();
+      updateCount();
+      setWordsMsg("已收到，審核後會出現在牆上 ✦",false);
+      done();
+    })
+    .catch(fail);
 });
 
 /* 出道照片圖廊：點擊放大 */
